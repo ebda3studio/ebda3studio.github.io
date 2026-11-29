@@ -1,0 +1,57 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>احجز موعدك — عيادة د. سارة (نموذج تجريبي)</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef6f5;color:#16302f;font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.7}
+.demo{background:#fff3cd;color:#7a5b00;text-align:center;font-size:14px;padding:6px}
+header{background:#0f766e;color:#fff;padding:22px 18px;text-align:center}header h1{margin:0;font-size:24px}header p{margin:4px 0 0;opacity:.9;font-size:15px}
+main{max-width:520px;margin:0 auto;padding:16px}
+.card{background:#fff;border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 1px 6px #0001}
+h2{font-size:18px;margin:0 0 10px;color:#0f766e}label{display:block;font-weight:600;margin:12px 0 4px;font-size:15px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #b9d3d0;border-radius:10px;font:inherit;background:#fff}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.slots button{padding:10px 0;border:1px solid #0f766e;background:#fff;color:#0f766e;border-radius:10px;font:inherit;cursor:pointer}
+.slots button.on{background:#0f766e;color:#fff}.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.send{width:100%;margin-top:16px;padding:15px;border:0;border-radius:12px;background:#25d366;color:#fff;font:inherit;font-weight:700;font-size:18px;cursor:pointer}
+.info{font-size:15px;color:#456}.err{color:#b00020;font-size:14px;min-height:20px}small{color:#678}
+</style></head><body>
+<div class="demo">نموذج تجريبي من استوديو إبداع — الاسم والبيانات للعرض فقط</div>
+<header><h1>عيادة د. سارة للأسنان</h1><p>سموحة، الإسكندرية · يوميًا ما عدا الجمعة · ٤ م – ٩ م</p></header>
+<main>
+<form id="f" class="card" novalidate>
+<h2>احجز موعدك</h2>
+<label for="svc">نوع الزيارة</label>
+<select id="svc"><option>كشف</option><option>إعادة كشف</option><option>تنظيف جير</option><option>حشو</option><option>تقويم</option><option>استشارة</option></select>
+<label for="date">اليوم</label><input type="date" id="date">
+<label>الميعاد المناسب</label><div class="slots" id="slots"></div>
+<label for="name">الاسم</label><input id="name" autocomplete="name" placeholder="اسمك بالكامل">
+<label for="phone">رقم الموبايل</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
+<label for="note">ملاحظات (اختياري)</label><textarea id="note" rows="2"></textarea>
+<div class="err" id="err"></div>
+<button class="send" type="submit">ابعت الطلب على واتساب</button>
+<p class="info">هيتفتح واتساب برسالة جاهزة. العيادة بتأكد معاك الميعاد برد على الرسالة.</p>
+</form>
+<div class="card info"><h2>معلومات العيادة</h2>📍 ٢٥ شارع فوزي معاذ، سموحة<br>🕓 ٤ م – ٩ م، الجمعة إجازة<br>📞 ٠١١٥ ٠٨٥ ٧٦٢٦ (رقم تجريبي)</div>
+</main>
+<script>
+var CLINIC_WA="201150857626",CLINIC="عيادة د. سارة للأسنان";
+var times=["16:00","16:30","17:00","17:30","18:00","18:30","19:00","19:30","20:00"],pick="";
+var d=document.getElementById("date"),sl=document.getElementById("slots"),err=document.getElementById("err");
+function iso(x){return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
+var t=new Date();d.min=iso(t);var m=new Date(t);m.setDate(m.getDate()+60);d.max=iso(m);
+var n=new Date(t);if(n.getDay()==5)n.setDate(n.getDate()+1);d.value=iso(n);
+function ar(s){return s.replace(/\d/g,function(c){return "٠١٢٣٤٥٦٧٨٩"[c]})}
+function draw(){sl.innerHTML="";pick="";var x=new Date(d.value+"T00:00");var closed=x.getDay()==5;
+var today=d.value==iso(new Date()),now=new Date();
+times.forEach(function(s){var b=document.createElement("button");b.type="button";b.textContent=ar(s);
+var h=s.split(":"),past=today&&(now.getHours()*60+now.getMinutes()>=h[0]*60+ +h[1]);b.disabled=closed||past;
+b.onclick=function(){pick=s;[].forEach.call(sl.children,function(c){c.classList.remove("on")});b.classList.add("on")};sl.appendChild(b)});
+if(closed)err.textContent="الجمعة إجازة، اختار يوم تاني."}
+d.onchange=function(){err.textContent="";draw()};draw();
+document.getElementById("f").onsubmit=function(e){e.preventDefault();
+var nm=document.getElementById("name").value.trim(),ph=document.getElementById("phone").value.replace(/[\s-]/g,"");
+if(!d.value||new Date(d.value+"T00:00").getDay()==5){err.textContent="اختار يوم صحيح (الجمعة إجازة).";return}
+if(!pick){err.textContent="اختار الميعاد.";return}
+if(nm.length<3){err.textContent="اكتب الاسم.";return}
+if(!/^(\+?20|0)?1[0125]\d{8}$/.test(ph.replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c)}))){err.textContent="رقم الموبايل غير صحيح.";return}
+err.textContent="";var note=document.getElementById("note").value.trim();
+var msg="طلب حجز — "+CLINIC+"\nالاسم: "+nm+"\nالموبايل: "+ph+"\nالزيارة: "+document.getElementById("svc").value+"\nاليوم: "+d.value+"\nالميعاد: "+pick+(note?"\nملاحظات: "+note:"");
+location.href="https://wa.me/"+CLINIC_WA+"?text="+encodeURIComponent(msg)};
+</script></body></html>
