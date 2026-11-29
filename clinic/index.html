@@ -25,13 +25,15 @@ input,select,textarea{width:100%;padding:12px;border:1px solid #b9d3d0;border-ra
 <label for="phone">رقم الموبايل</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx">
 <label for="note">ملاحظات (اختياري)</label><textarea id="note" rows="2"></textarea>
 <div class="err" id="err"></div>
-<button class="send" type="submit">ابعت الطلب على واتساب</button>
+<button class="send" type="submit">ابعت الطلب (معاينة تجريبية)</button>
 <p class="info">هيتفتح واتساب برسالة جاهزة. العيادة بتأكد معاك الميعاد برد على الرسالة.</p>
 </form>
-<div class="card info"><h2>معلومات العيادة</h2>📍 ٢٥ شارع فوزي معاذ، سموحة<br>🕓 ٤ م – ٩ م، الجمعة إجازة<br>📞 ٠١١٥ ٠٨٥ ٧٦٢٦ (رقم تجريبي)</div>
+<div class="card" id="pv" style="display:none;border:2px dashed #b45309"><h2>معاينة الرسالة (نموذج تجريبي، مفيش حاجة اتبعتت)</h2><pre id="pvt" style="white-space:pre-wrap;font:inherit;background:#dcf8c6;border-radius:10px;padding:12px;margin:0"></pre><p class="info">في النسخة الحقيقية للعيادة، الضغط على الزرار بيفتح واتساب العيادة بالرسالة دي جاهزة للإرسال.</p></div>
+<div class="card info"><h2>معلومات العيادة</h2>📍 ٢٥ شارع فوزي معاذ، سموحة<br>🕓 ٤ م – ٩ م، الجمعة إجازة<br>📞 ٠١٠٠ ٠٠٠ ٠٠٠٠ (رقم تجريبي وهمي)</div>
 </main>
 <script>
-var CLINIC_WA="201150857626",CLINIC="عيادة د. سارة للأسنان";
+/* غيّر الرقم ده لرقم واتساب العيادة (بالصيغة الدولية، مثال 2010XXXXXXXX). طالما فيه XXXX الصفحة بتعرض معاينة بس ومبتبعتش حاجة */
+var CLINIC_WA="20XXXXXXXXXX",CLINIC="عيادة د. سارة للأسنان";
 var times=["16:00","16:30","17:00","17:30","18:00","18:30","19:00","19:30","20:00"],pick="";
 var d=document.getElementById("date"),sl=document.getElementById("slots"),err=document.getElementById("err");
 function iso(x){return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
@@ -53,5 +55,6 @@ if(nm.length<3){err.textContent="اكتب الاسم.";return}
 if(!/^(\+?20|0)?1[0125]\d{8}$/.test(ph.replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c)}))){err.textContent="رقم الموبايل غير صحيح.";return}
 err.textContent="";var note=document.getElementById("note").value.trim();
 var msg="طلب حجز — "+CLINIC+"\nالاسم: "+nm+"\nالموبايل: "+ph+"\nالزيارة: "+document.getElementById("svc").value+"\nاليوم: "+d.value+"\nالميعاد: "+pick+(note?"\nملاحظات: "+note:"");
-location.href="https://wa.me/"+CLINIC_WA+"?text="+encodeURIComponent(msg)};
+if(/^\d{11,13}$/.test(CLINIC_WA)){location.href="https://wa.me/"+CLINIC_WA+"?text="+encodeURIComponent(msg);return}
+var pv=document.getElementById("pv");pv.style.display="block";document.getElementById("pvt").textContent=msg;pv.scrollIntoView({behavior:"smooth"})};
 </script></body></html>
