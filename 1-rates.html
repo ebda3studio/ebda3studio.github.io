@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>أسعار العملات اليوم في مصر</title>
+<style>body{font-family:Tahoma,Arial,sans-serif;background:#f4f6f8;margin:0;color:#1b2a3a}header{background:#0b3d5c;color:#fff;padding:22px;text-align:center}h1{margin:0;font-size:24px}main{max-width:640px;margin:16px auto;padding:0 12px}.c{background:#fff;border-radius:12px;padding:14px 18px;margin:10px 0;display:flex;justify-content:space-between;box-shadow:0 1px 4px #0002;font-size:18px}.c b{color:#0b3d5c}.n{font-size:13px;color:#555;line-height:1.8}#st{text-align:center;color:#555;margin:12px}a{color:#0b6aa8}.calc{background:#fff;border-radius:12px;padding:14px;margin:10px 0}input,select{font-size:17px;padding:8px;margin:4px;width:40%}</style></head><body>
+<header><h1>أسعار العملات مقابل الجنيه المصري</h1><div id="d">جاري التحميل...</div></header><main>
+<div id="st"></div><div id="list"></div>
+<div class="calc"><b>محول سريع</b><br><input id="a" type="number" value="100" oninput="cv()"><select id="f" onchange="cv()"></select><br>= <b id="r"></b> جنيه مصري</div>
+<p class="n"><b>مصدر الأسعار:</b> <a href="https://www.exchangerate-api.com" rel="noopener">ExchangeRate-API</a>، وهي أسعار السوق المرجعية وبتتحدث مرة كل يوم. <b>مش سعر البنك ولا السوق الموازي</b>، والسعر الفعلي في البنك أو مكتب الصرف ممكن يختلف. للسعر الرسمي راجع <a href="https://www.cbe.org.eg" rel="noopener">البنك المركزي المصري</a>.<br><b>الذهب:</b> سعر الذهب بيتغير على مدار اليوم، راجع سعر يوم النهاردة من <a href="https://www.gold-price-today.com" rel="noopener">موقع أسعار الذهب</a> أو من الصايغ.</p></main>
+<script>
+var N={USD:"دولار أمريكي",EUR:"يورو",GBP:"جنيه إسترليني",SAR:"ريال سعودي",AED:"درهم إماراتي",KWD:"دينار كويتي",QAR:"ريال قطري"},R=null;
+fetch("https://open.er-api.com/v6/latest/USD").then(r=>r.json()).then(j=>{if(j.result!=="success")throw 0;R=j.rates;var e=R.EGP,L=document.getElementById("list"),S=document.getElementById("f");
+for(var k in N){var v=e/R[k];L.innerHTML+='<div class="c"><span>'+N[k]+' ('+k+')</span><b>'+v.toFixed(2)+' ج.م</b></div>';S.innerHTML+='<option value="'+k+'">'+N[k]+'</option>'}
+document.getElementById("d").textContent="آخر تحديث للمصدر: "+new Date(j.time_last_update_utc).toLocaleString("ar-EG",{dateStyle:"full",timeStyle:"short"});cv()}).catch(()=>{document.getElementById("st").textContent="تعذر تحميل الأسعار الآن. حاول بعد قليل."});
+function cv(){if(!R)return;var f=document.getElementById("f").value,a=+document.getElementById("a").value;document.getElementById("r").textContent=(a*R.EGP/R[f]).toFixed(2)}
+</script></body></html>
