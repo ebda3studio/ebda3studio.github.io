@@ -43,7 +43,7 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 </head>
 <body>
 <header><h1>🩸 قطرة أمل</h1><p>سجل متبرعي الدم · قرية ديسط · مركز طلخا · الدقهلية</p><p>قريتنا... ناسنا... إحنا أولى ببعض</p>
-<div class="stats"><div><b id="cnt">0</b>متبرع مسجل</div><div><b id="cav">0</b>متاح الآن</div></div></header>
+<div class="stats"><div><b id="cnt">0</b>متبرع مسجل</div><div><b id="cav">0</b>مستعد للتواصل</div></div></header>
 <main>
 <section>
 <h2>ابحث عن متبرع</h2>
@@ -51,9 +51,9 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 <div><label for="sb">الفصيلة</label><select id="sb"><option value="">الكل</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></div>
 <div><label for="sa">المنطقة</label><select id="sa"><option value="">الكل</option></select></div>
 </div>
-<label class="chk"><input type="checkbox" id="so" checked><span>اعرض المتاحين للتبرع فقط</span></label>
+<label class="chk"><input type="checkbox" id="so" checked><span>اعرض المستعدين للتواصل فقط</span></label>
 <div id="list"><p>جاري التحميل...</p></div>
-<div class="note">⚠️ في الحالات الطارئة اتصل بالمتبرع مباشرة، ويفضّل إجراء تحليل الفصيلة والفحص الطبي في المستشفى قبل التبرع. الموقع للتواصل فقط ولا يغني عن الفحص الطبي.</div>
+<div class="note">⚠️ في الحالات الطارئة اتصل بالمتبرع مباشرة، وتواصل أيضاً مع المستشفى أو بنك الدم في نفس الوقت. يلزم تحليل الفصيلة والفحص الطبي في المستشفى قبل التبرع. الموقع للتواصل فقط ولا يؤكد أن أي شخص مناسب أو مسموح له بالتبرع.</div>
 </section>
 <section>
 <h2>سجّل كمتبرع</h2>
@@ -73,8 +73,8 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 <label for="nt">ملاحظات (اختياري)</label><input id="nt" maxlength="200" placeholder="مثال: أفضل الاتصال بعد الساعة 4 عصراً">
 <label for="pin">رمز سري (4 إلى 6 أرقام) لتعديل بياناتك أو حذفها لاحقاً</label><input id="pin" type="password" inputmode="numeric" required maxlength="6" placeholder="احفظه ولا تعطيه لأحد">
 <input class="hp" id="hp" tabindex="-1" autocomplete="off">
-<label class="chk"><input type="checkbox" id="av" checked><span>متاح للتبرع الآن</span></label>
-<label class="chk"><input type="checkbox" id="c" required><span>أوافق على ظهور اسمي ورقم موبايلي وفصيلة دمي في سجل المتبرعين، وأوافق أن يتواصل معي أي شخص يحتاج دم في حالة طارئة. يمكنني حذف بياناتي في أي وقت.</span></label>
+<label class="chk"><input type="checkbox" id="av" checked><span>مستعد للتواصل الآن</span></label>
+<label class="chk"><input type="checkbox" id="c" required><span>أوافق على ظهور بياناتي التالية علناً لأي شخص يدخل الموقع: الاسم، رقم الموبايل، رقم الواتساب، فصيلة الدم، المنطقة، تاريخ آخر تبرع، والملاحظات. وأوافق أن يتواصل معي أي شخص يحتاج دم. يمكنني حذف بياناتي في أي وقت.</span></label>
 <button type="submit" id="sub">تسجيل</button>
 <div id="msg"></div>
 </form>
@@ -84,7 +84,7 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 <label for="mp">رقم الموبايل المسجل</label><input id="mp" type="tel" inputmode="numeric">
 <label for="mpin">الرمز السري</label><input id="mpin" type="password" inputmode="numeric" maxlength="6">
 <label for="mld">تاريخ آخر تبرع جديد (اختياري)</label><input id="mld" type="date">
-<label class="chk"><input type="checkbox" id="mav" checked><span>متاح للتبرع الآن</span></label>
+<label class="chk"><input type="checkbox" id="mav" checked><span>مستعد للتواصل الآن</span></label>
 <button class="sec" id="mu" type="button">حفظ التعديل</button>
 <button class="sec" id="md" type="button">حذف بياناتي نهائياً</button>
 <div id="mmsg"></div>
@@ -106,7 +106,7 @@ function wait(x){var d=days(x.last);if(d===null||isNaN(d))return 0;var need=x.ge
 function p(n){n=String(n||'').replace(/\D/g,'');return n.charAt(0)==='0'?'2'+n:n}
 function show(){var b=$('sb').value,a=$('sa').value,h='',n=0;
 D.filter(function(x){return(!b||x.blood==b)&&(!a||x.area==a)&&(!$('so').checked||x.avail)}).sort(function(x,y){return (wait(x)>0)-(wait(y)>0)}).forEach(function(x){n++;
-var w=wait(x),c=x.contact||'',st=!x.avail?'<span class="tag no">غير متاح حالياً</span>':(w?'<span class="tag wait">يقدر يتبرع بعد '+w+' يوم</span>':'<span class="tag ok">متاح الآن</span>');
+var w=wait(x),c=x.contact||'',st=!x.avail?'<span class="tag no">غير مستعد للتواصل حالياً</span>':(w?'<span class="tag wait">تبرع مؤخراً</span>':'<span class="tag ok">مستعد للتواصل</span>');
 var act='<div class="act">';if(c.indexOf('مكالمة')>-1||!c)act+='<a href="tel:'+esc(x.phone)+'">📞 اتصال</a>';
 if(c.indexOf('واتساب')>-1)act+='<a class="w" href="https://wa.me/'+p(x.wa||x.phone)+'">واتساب</a>';
 if(c.indexOf('SMS')>-1)act+='<a class="s" href="sms:'+esc(x.phone)+'">رسالة</a>';act+='</div>';
