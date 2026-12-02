@@ -91,7 +91,7 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 <label class="chk"><input type="checkbox" id="mav" checked><span>مستعد للتواصل الآن</span></label>
 <button class="sec" id="mu" type="button">حفظ التعديل</button>
 <button class="sec" id="md" type="button">حذف بياناتي من القائمة</button>
-<div class="note">الحذف بيشيل بياناتك من القائمة العامة بس. بياناتك بتبقى محفوظة عند مسؤول الموقع للمراجعة ومنع إضافة نفس الشخص تاني، ومش بتظهر لأي زائر.</div>
+<div class="note">الحذف بيشيل بياناتك من القائمة العامة بس. بياناتك بتبقى محفوظة عند مسؤول الموقع للمراجعة، ومش بتظهر لأي زائر.</div>
 <div id="mmsg"></div>
 </details>
 </section>
@@ -129,7 +129,7 @@ $('f').onsubmit=function(e){e.preventDefault();var c=[].slice.call(document.quer
 if(!c){say('msg','اختر طريقة تواصل واحدة على الأقل',0);return}
 $('sub').disabled=true;post({action:'register',name:$('n').value,phone:$('p').value,wa:$('w').value,blood:$('b').value,gender:$('g').value,last:$('ld').value,area:$('a').value,contact:c,note:$('nt').value,pin:$('pin').value,avail:$('av').checked,hp:$('hp').value},function(r){$('sub').disabled=false;
 if(r.ok){say('msg','تم التسجيل بنجاح، شكراً لك 🩸 ربنا يتقبل منك. احتفظ بالرمز السري.',1);$('f').reset();$('a').value='ديسط';load()}else say('msg',r.err||'حدث خطأ',0)})};
-function man(a){if(a==='delete'&&!confirm('هنشيل بياناتك من القائمة العامة، فمش هتظهر لأي زائر. بس بياناتك (الاسم والرقم) هتفضل محفوظة عند مسؤول الموقع للمراجعة ومنع إضافة نفس الشخص تاني. تحب نكمل؟'))return;post({action:a,phone:$('mp').value,pin:$('mpin').value,avail:$('mav').checked,last:$('mld').value},function(r){if(r.ok){say('mmsg',a==='delete'?'تم إخفاء بياناتك من القائمة العامة، وبياناتك محفوظة عند مسؤول الموقع':'تم حفظ التعديل',1);load()}else say('mmsg',r.err||'حدث خطأ',0)})}
+function man(a){if(a==='delete'&&!confirm('هنشيل بياناتك من القائمة العامة، فمش هتظهر لأي زائر. بس بياناتك (الاسم والرقم) هتفضل محفوظة عند مسؤول الموقع للمراجعة. تحب نكمل؟'))return;post({action:a,phone:$('mp').value,pin:$('mpin').value,avail:$('mav').checked,last:$('mld').value},function(r){if(r.ok){say('mmsg',a==='delete'?'تم إخفاء بياناتك من القائمة العامة، وبياناتك محفوظة عند مسؤول الموقع':'تم حفظ التعديل',1);load()}else say('mmsg',r.err||'حدث خطأ',0)})}
 $('mu').onclick=function(){man('update')};$('md').onclick=function(){man('delete')};
 load();
 </script>
