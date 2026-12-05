@@ -43,6 +43,15 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 .promo h3{margin:0 0 4px;font-size:16px;color:#b71c1c}.promo p{margin:0 0 10px;font-size:14px;color:#444}
 .promo .pb{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
 .promo .pb a{flex:1 1 130px;max-width:220px;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:bold;background:#b71c1c;color:#fff}.promo .pb a.wa{background:#128c7e}.promo .pb a.o{background:#fff;color:#b71c1c;border:1px solid #b71c1c}
+.act button.kb{width:auto;margin:0;padding:5px 12px;border-radius:8px;font-size:14px;background:#128c7e}
+.rv{margin-top:8px}
+.rvf{display:flex;gap:6px;flex-wrap:wrap}
+.rvf input{flex:1 1 120px;padding:8px;font-size:15px}
+.rvf button{width:auto;flex:0 0 auto;margin:0;padding:8px 14px;font-size:14px}
+.rnum{background:#e8f5e9;border-radius:8px;padding:8px 10px;font-size:15px}
+.rnum a{color:#1b5e20;font-weight:bold}
+.rnum .w{display:inline-block;text-decoration:none;color:#fff;background:#128c7e;padding:6px 14px;border-radius:8px;font-size:14px;margin-top:6px}
+.rm{margin-top:6px;font-size:13px}
 </style>
 </head>
 <body>
@@ -78,8 +87,8 @@ footer{text-align:center;font-size:12px;color:#777;padding:18px}footer a{color:#
 <label for="pin">رمز سري (4 إلى 6 أرقام) لتعديل بياناتك أو حذفها من القائمة لاحقاً</label><input id="pin" type="password" inputmode="numeric" required maxlength="6" placeholder="احفظه ولا تعطيه لأحد">
 <input class="hp" id="hp" tabindex="-1" autocomplete="off">
 <label class="chk"><input type="checkbox" id="av" checked><span>مستعد للتواصل الآن</span></label>
-<label class="chk"><input type="checkbox" id="c" required><span>أوافق على تخزين اسمي ورقم موبايلي وفصيلة الدم والمنطقة وتاريخ آخر تبرع في سجل متبرعين تطوعي، وعلى أن يتواصل معي من يحتاج دم. التسجيل مجاني وتطوعي بالكامل، وأقدر أطلب حذف بياناتي في أي وقت.</span></label>
-<div class="note"><b>الخصوصية:</b> السجل ده تطوعي ويديره مسؤول سجل متبرعي ديسط (قرية ديسط، مركز طلخا). بنجمع الاسم ورقم الموبايل والواتساب وفصيلة الدم والمنطقة وتاريخ آخر تبرع والملاحظات، لغرض واحد: توصيل من يحتاج الدم بمتبرع. مش بنبيع البيانات ولا بنستخدمها في إعلانات ولا بنشاركها مع أي جهة. القائمة العامة بتعرض فصيلة الدم والمنطقة والتوفر فقط، من غير اسم أو رقم. للتواصل أو لطلب حذف بياناتك: واتساب 01022176996.</div>
+<label class="chk"><input type="checkbox" id="c" required><span>أوافق على تخزين اسمي ورقم موبايلي وفصيلة الدم والمنطقة وتاريخ آخر تبرع في سجل متبرعين تطوعي، وعلى أن يتواصل معي من يحتاج دم. ورقم موبايلي هيظهر لأي شخص يطلبه للتبرع بعد ما يكتب اسمه ورقمه، والطلب بيتسجل عند مسؤول السجل. التسجيل مجاني وتطوعي بالكامل، وأقدر أطلب حذف بياناتي في أي وقت.</span></label>
+<div class="note"><b>الخصوصية:</b> السجل ده تطوعي ويديره مسؤول سجل متبرعي ديسط (قرية ديسط، مركز طلخا). بنجمع الاسم ورقم الموبايل والواتساب وفصيلة الدم والمنطقة وتاريخ آخر تبرع والملاحظات، لغرض واحد: توصيل من يحتاج الدم بمتبرع. مش بنبيع البيانات ولا بنستخدمها في إعلانات ولا بنشاركها مع أي جهة. القائمة العامة بتعرض فصيلة الدم والمنطقة والتوفر فقط، من غير اسم أو رقم. رقم المتبرع بيظهر بس لما حد يطلبه للتبرع ويكتب اسمه ورقمه، والطلب بيتسجل عند مسؤول السجل. للتواصل أو لطلب حذف بياناتك: واتساب 01022176996.</div>
 <div class="note"><b>مدة الحفظ:</b> بنراجع السجلات كل 12 شهر. أي سجل مش متأكدين إن صاحبه لسه عايز يستمر بيتشال، وبنحاول نبلغ المتبرع قبل الحذف.</div>
 <button type="submit" id="sub">تسجيل</button>
 <div id="msg"></div>
@@ -115,7 +124,7 @@ function show(){var b=$('sb').value,a=$('sa').value,h='',n=0;
 D.filter(function(x){return(!b||x.blood==b)&&(!a||x.area==a)&&(!$('so').checked||(x.avail&&rd(x)))}).sort(function(x,y){return (rd(x)?1:0)-(rd(y)?1:0)}).forEach(function(x){n++;
 var st=!x.avail?'<span class="tag no">غير مستعد للتواصل حالياً</span>':(rd(x)?'<span class="tag ok">مستعد للتواصل</span>':'<span class="tag wait">تبرع مؤخراً</span>');
 var t=encodeURIComponent('السلام عليكم، محتاج متبرع فصيلة '+(x.blood||'')+' في '+(x.area||'')+' — من سجل متبرعي ديسط');
-var act='<div class="act"><a class="w" href="https://wa.me/'+WA+'?text='+t+'" target="_blank" rel="noopener">اطلب متبرع على واتساب</a></div>';
+var act='<div class="act"><button type="button" class="kb" data-id="'+esc(x.id)+'" onclick="kashf(this)">اكشف الرقم</button></div><div class="rv" id="rv_'+esc(x.id)+'"></div>';
 h+='<div class="card"><div><b>فصيلة '+esc(x.blood)+'</b><small>'+esc(x.area)+'</small> '+st+act+'</div><div class="bt">'+esc(x.blood)+'</div></div>'});
 $('list').innerHTML=n?h:'<p>'+(D.length?'لا يوجد متبرعين بهذه المواصفات.':'السجل جديد ولسه مفيش متبرعين. كن أول من يسجّل ✨')+'</p>';
 $('cnt').textContent=D.length;$('cav').textContent=D.filter(function(x){return x.avail&&rd(x)}).length}
@@ -124,6 +133,14 @@ var s=$('sa'),v=s.value;s.innerHTML='<option value="">الكل</option>'+al.map(
 $('al').innerHTML=al.map(function(a){return'<option value="'+esc(a)+'">'}).join('');show()}).catch(function(){$('list').innerHTML='<p>تعذر تحميل القائمة، حدّث الصفحة.</p>'})}
 function post(o,cb){fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(o)}).then(function(r){return r.json()}).then(cb).catch(function(){cb({ok:false,err:'تعذر الاتصال، حاول مرة أخرى'})})}
 function say(id,t,ok){var e=$(id);e.style.display='block';e.style.color=ok?'#1b5e20':'#b71c1c';e.textContent=t}
+function kashf(b){var id=b.getAttribute('data-id'),box=$('rv_'+id);if(!box||box.getAttribute('data-open')==='1')return;
+box.setAttribute('data-open','1');b.style.display='none';
+box.innerHTML='<div class="rvf"><input id="rn_'+id+'" placeholder="اسمك" maxlength="80"><input id="rp_'+id+'" type="tel" inputmode="numeric" placeholder="رقم موبايلك" maxlength="15"><button type="button" onclick="kashfGo(\''+id+'\')">اعرض الرقم</button></div><div class="rm" id="rm_'+id+'"></div>'}
+function kashfGo(id){var n=$('rn_'+id).value,p=$('rp_'+id).value,m=$('rm_'+id);m.style.color='#555';m.textContent='جاري التحقق...';
+post({action:'reveal',id:id,rname:n,rphone:p},function(r){
+if(r.ok){var ph=String(r.phone||''),wa='20'+ph.replace(/^0/,'');
+$('rv_'+id).innerHTML='<div class="rnum">رقم المتبرع: <a href="tel:'+esc(ph)+'">'+esc(ph)+'</a><a class="w" href="https://wa.me/'+esc(wa)+'" target="_blank" rel="noopener">واتساب المتبرع</a></div>'}
+else{m.style.color='#b71c1c';m.textContent=r.err||'حدث خطأ'}})}
 ['sb','sa','so'].forEach(function(i){$(i).onchange=show});
 $('f').onsubmit=function(e){e.preventDefault();var c=[].slice.call(document.querySelectorAll('.cm')).filter(function(x){return x.checked}).map(function(x){return x.value}).join('، ');
 if(!c){say('msg','اختر طريقة تواصل واحدة على الأقل',0);return}
