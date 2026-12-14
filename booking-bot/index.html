@@ -95,8 +95,9 @@
     box-shadow:0 1px 1px rgba(0,0,0,.08);
   }
   .row{display:flex;margin-bottom:6px}
-  .row.out{justify-content:flex-start}
-  .row.in{justify-content:flex-end}
+  /* RTL: own messages sit at the end (left), incoming at the start (right) */
+  .row.out{justify-content:flex-end}
+  .row.in{justify-content:flex-start}
   .bubble{
     max-width:82%;
     background:var(--in);
@@ -109,7 +110,7 @@
     word-wrap:break-word;
     animation:pop .16s ease-out;
   }
-  .row.in .bubble{background:var(--out)}
+  .row.out .bubble{background:var(--out)}
   @keyframes pop{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}
   .bubble .time{
     position:absolute;bottom:3px;left:8px;
@@ -222,7 +223,10 @@
       </div>
       <div class="status" id="status">متصل الآن</div>
     </div>
-    <div class="hdr-icons" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+    <div class="hdr-icons" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="#fff"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11z"/></svg>
+      <span>⋮</span>
+    </div>
   </header>
 
   <main class="chat" id="chat" aria-live="polite">
