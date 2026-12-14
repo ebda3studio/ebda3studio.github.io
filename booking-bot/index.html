@@ -179,7 +179,7 @@
     padding:8px 12px;
     box-shadow:0 1px 1px rgba(0,0,0,.08);
   }
-  .composer .field .emoji{color:#8696a0;font-size:18px}
+  .composer .emoji{color:#54656f;font-size:20px;flex:0 0 auto;padding:0 2px}
   .composer input{
     flex:1;
     border:0;
@@ -235,8 +235,8 @@
   <div class="chips" id="chips"></div>
 
   <form class="composer" id="composer" autocomplete="off">
+    <span class="emoji" aria-hidden="true">😊</span>
     <div class="field">
-      <span class="emoji" aria-hidden="true">😊</span>
       <input id="input" type="text" placeholder="اكتب رسالة" aria-label="اكتب رسالة" enterkeyhint="send">
     </div>
     <button class="send" type="submit" aria-label="إرسال">
