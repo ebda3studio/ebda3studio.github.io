@@ -407,7 +407,7 @@ function finalize(){
   sess=S.sess;
   setTimeout(function(){
     if(sess!==S.sess||S.step!=='done'){return;}
-    bot('🔔 *تذكير بالموعد*\nفاضل ٢٤ ساعة على ميعادك في '+cfg.name+'.\n📅 '+dateLabel(new Date(b.date+'T00:00:00'))+' — '+fmt12(b.time)+'\n\nلو محتاج تأجل أو تلغي، اكتب *تأجيل* أو *إلغاء*.',{buttons:[{label:'🔄 حجز تاني',value:'go:book'},{label:'🕒 مواعيد العمل',value:'go:hours'},{label:'📍 العنوان',value:'go:address'}],delay:520});
+    bot('🔔 *تذكير بموعدك*\n📍 '+cfg.name+'.\n📅 '+dateLabel(new Date(b.date+'T00:00:00'))+' — '+fmt12(b.time)+'\n\nلو محتاج تأجل أو تلغي، اكتب *تأجيل* أو *إلغاء*.',{buttons:[{label:'🔄 حجز تاني',value:'go:book'},{label:'🕒 مواعيد العمل',value:'go:hours'},{label:'📍 العنوان',value:'go:address'}],delay:520});
   },4200);
 }
 function handle(v){
@@ -484,7 +484,7 @@ function route(t){
   var low=t.toLowerCase();
   if(/^(اهلا|أهلا|هلا|هاي|مرحبا|السلام|سلام|hi|hello|hey)/.test(low)){greet();return;}
   if(/(خدمات|الخدمة|عندكم|عندكوا|منيو|قائمة|بتقدموا)/.test(t)){showServices();return;}
-  if(/(مواعيد العمل|ساعات|امتى|إمتى|فاتحين|مفتوح|مقفول|بتقفلوا|بتفتحوا|شغالين)/.test(t)){showHours();return;}
+  if(/(مواعيد|ساعات|امتى|إمتى|فاتحين|مفتوح|مقفول|بتقفلوا|بتفتحوا|شغالين)/.test(t)){showHours();return;}
   if(/(عنوان|فين|مكانكم|لوكيشن|لوكشن|خريطة)/.test(t)){showAddress();return;}
   if(/(بكام|سعر|أسعار|اسعار)/.test(t)){bot('السعر بيختلف حسب الخدمة، والمسؤول بيرد عليك بالتفاصيل 💬\nتحب أحجزلك ميعاد؟',{buttons:[{label:bookLabel(),value:'go:book'},{label:'💼 الخدمات',value:'go:services'}],delay:600});return;}
   if(/(الغاء|إلغاء|الغي|ألغي)/.test(t)){S.step='menu';S.b={};bot('تمام، اتلغى 👍 لو حبيت تحجز من جديد اكتب *حجز*.',{buttons:menuBtns(),delay:600});return;}
