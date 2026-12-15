@@ -56,6 +56,7 @@ body{
 .cv-head .contact{font-size:8.6pt;color:var(--muted);text-align:left;line-height:1.75;min-width:46%}
 .cv-head .contact span{display:block;white-space:nowrap}
 .cv-head .contact b{color:#2c3b42;font-weight:600}
+.cv-head .contact .num{direction:ltr;unicode-bidi:isolate;text-align:left}
 
 h2.sec{
   font-family:"Noto Kufi Arabic",sans-serif;font-size:10.5pt;color:var(--accent);
@@ -91,7 +92,13 @@ p{margin:0 0 5px}
 @media print{
   body{background:#fff}
   .toolbar,.hint{display:none !important}
-  .sheet{width:auto;min-height:auto;margin:0;padding:11mm 13mm;box-shadow:none}
+  .sheet{width:auto;min-height:auto;margin:0;padding:9mm 12mm;box-shadow:none;font-size:9.5pt;line-height:1.5}
+  h2.sec{margin:9px 0 4px}
+  .summary{font-size:9.2pt}
+  .job{margin-bottom:6px}
+  .job li{font-size:9.2pt}
+  .job .title{font-size:9.9pt}
+  .note-foot{margin-top:6px;font-size:7.6pt;padding-top:5px}
   h2.sec,.job,.edu{break-inside:avoid}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
@@ -133,9 +140,9 @@ p{margin:0 0 5px}
     </div>
     <div class="contact">
       <span><b>الإسكندرية، مصر</b></span>
-      <span>0100 555 1234</span>
-      <span>ahmed.shareef@example.com</span>
-      <span>linkedin.com/in/ahmedshareef</span>
+      <span class="num">0100 555 1234</span>
+      <span class="num">ahmed.shareef@example.com</span>
+      <span class="num">linkedin.com/in/ahmedshareef</span>
     </div>
   </header>
 
