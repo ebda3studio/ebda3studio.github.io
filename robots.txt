@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /quad-vision-offer/
 
 Sitemap: https://ebda3studio.github.io/sitemap.xml
