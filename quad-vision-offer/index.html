@@ -97,6 +97,11 @@
     .meta div{flex:1 1 0}
     .works{display:grid;grid-template-columns:1fr 1fr}
   }
+  @media(max-width:559px){
+    .meta{flex-direction:column}
+    .meta div{flex:1 1 auto;border-left:0;border-top:1px solid #e3ecee}
+    .meta div:first-child{border-top:0}
+  }
 </style>
 </head>
 <body>
