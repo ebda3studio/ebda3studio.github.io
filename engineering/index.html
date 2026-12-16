@@ -68,6 +68,7 @@ section{padding:58px 0}
 .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
 .vcard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
   box-shadow:0 1px 0 rgba(43,26,18,.03),0 14px 34px -28px rgba(43,26,18,.5)}
+.vcard video{display:block;width:100%;aspect-ratio:16/9;background:#12100e;object-fit:cover}
 .vcard .frame{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#1b1613;overflow:hidden;border:0;cursor:pointer}
 .vcard .frame img{width:100%;height:100%;object-fit:cover;display:block}
 .vcard .frame .play{position:absolute;inset:0;display:grid;place-items:center;
@@ -150,13 +151,13 @@ footer a{color:var(--gold-deep);text-decoration:none}
     <div class="videos">
 
       <article class="vcard">
-        <div class="ph"><span class="soon">قريبًا</span><span class="lbl">شقة ١٥٠ متر — اللفة فاضية</span></div>
+        <video controls playsinline preload="metadata" src="/engineering/videos/apt150_empty.mp4"></video>
         <div class="vcap"><b>شقة ١٥٠ متر — اللفة فاضية</b><span>الوحدة كاملة قبل أي فرش: المساحات والفتحات والنور.</span></div>
       </article>
 
       <article class="vcard">
-        <div class="ph"><span class="soon">قريبًا</span><span class="lbl">نفس الشقة — اللفة بالفرش</span></div>
-        <div class="vcap"><b>نفس الشقة — اللفة بالفرش</b><span>نفس الكاميرا ونفس الترتيب، وكل أوضة بفرشها.</span></div>
+        <video controls playsinline preload="metadata" src="/engineering/videos/apt150_furnished.mp4"></video>
+        <div class="vcap"><b>نفس الشقة — اللفة بالعفش</b><span>نفس الكاميرا ونفس الترتيب، وكل أوضة بفرشها.</span></div>
       </article>
 
       <article class="vcard">
