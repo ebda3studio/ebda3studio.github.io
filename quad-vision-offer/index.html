@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عرض سعر — Ebda3 Studio</title>
+<meta name="description" content="عرض سعر: فصل الخلفية وإخراج فيديو ألفا بخلفية شفافة جاهز للهولوجرام — Ebda3 Studio">
+<meta name="theme-color" content="#16202a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:"Cairo","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+    background:#f4efec;color:#16202a;line-height:1.7;
+    padding:16px 12px 32px;
+  }
+  .wrap{max-width:720px;margin:0 auto;background:#fff;border-radius:18px;overflow:hidden;
+        box-shadow:0 6px 28px rgba(22,32,42,.08)}
+  .bar{height:6px;background:linear-gradient(90deg,#0e7c86,#1d5f6e 55%,#16202a)}
+  .inner{padding:22px 18px 26px}
+
+  header.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+             padding-bottom:16px;border-bottom:1px solid #e6ebee}
+  .brand{font-size:19px;font-weight:800;letter-spacing:.01em;direction:ltr;text-align:right}
+  .brand span{display:block;font-size:11px;font-weight:400;color:#6b7c86;margin-top:2px;direction:rtl}
+  .doc{font-size:13px;font-weight:700;color:#0e7c86;white-space:nowrap;padding-top:3px}
+  .doc span{display:block;font-size:9px;font-weight:400;letter-spacing:.18em;color:#93a1a9;direction:ltr;text-align:left}
+
+  h1{font-size:22px;font-weight:800;line-height:1.5;margin:20px 0 8px}
+  .lead{font-size:14px;color:#5c6b75}
+
+  .meta{margin:18px 0 4px;background:#f4f8f9;border:1px solid #e3ecee;border-radius:12px;
+        display:flex;flex-wrap:wrap;gap:0;overflow:hidden}
+  .meta div{flex:1 1 40%;padding:12px 14px;border-left:1px solid #e3ecee}
+  .meta div:last-child{border-left:0}
+  .meta b{display:block;font-size:10px;font-weight:400;color:#7d8b94;margin-bottom:3px}
+  .meta i{font-style:normal;font-size:13px;font-weight:700}
+
+  h2{font-size:15px;font-weight:800;margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:4px;height:15px;border-radius:2px;background:#0e7c86;display:block}
+
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{font-size:10.5px;font-weight:700;color:#7d8b94;text-align:right;padding:0 4px 8px;border-bottom:1.5px solid #16202a}
+  thead th:last-child{text-align:left}
+  tbody td{padding:12px 4px;border-bottom:1px solid #e6ebee}
+  tbody td:last-child{text-align:left;font-weight:700;color:#0e7c86;font-size:15px;white-space:nowrap}
+  tbody td small{font-size:11px;font-weight:400;color:#6b7c86}
+  tbody tr.total td{background:#f4f8f9;border-bottom:0}
+  tbody tr.total td:first-child{border-radius:0 10px 10px 0}
+  tbody tr.total td:last-child{border-radius:10px 0 0 10px;font-size:16px}
+
+  .example{margin-top:10px;font-size:12px;color:#6b7c86;background:#fbfdfd;
+           border:1px dashed #d8e4e7;border-radius:10px;padding:10px 14px}
+  .example b{color:#16202a}
+
+  ul.inc{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:14px}
+  ul.inc li{display:flex;gap:9px;align-items:flex-start}
+  ul.inc svg{flex:0 0 auto;margin-top:3px}
+  ul.inc li.wide{background:#f4f8f9;border:1px solid #dfe9ec;border-radius:10px;padding:11px 13px;font-weight:600}
+  ul.inc li.wide em{font-style:normal;color:#0e7c86;font-weight:800}
+
+  ol.steps{list-style:none;display:flex;flex-direction:column;gap:12px}
+  ol.steps li{display:flex;gap:11px;align-items:flex-start;font-size:14px}
+  ol.steps .n{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:#0e7c86;color:#fff;
+              font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:3px}
+
+  .works{display:flex;flex-direction:column;gap:10px}
+  .work{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;
+        border:1px solid #e0e8ea;border-radius:12px;padding:13px 15px;color:#16202a;font-size:14px;font-weight:700;
+        transition:border-color .15s,background .15s}
+  .work:active{background:#f4f8f9}
+  .work small{display:block;font-size:11px;font-weight:400;color:#7d8b94;margin-top:2px}
+  .work .arrow{color:#0e7c86;font-size:18px;line-height:1}
+
+  .cta{margin:26px 0 6px;text-align:center;font-size:13px;color:#5c6b75}
+  a.wa{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;
+       background:#25d366;color:#fff;text-decoration:none;font-size:17px;font-weight:800;
+       border-radius:14px;padding:16px;box-shadow:0 4px 14px rgba(37,211,102,.28)}
+  a.wa:active{background:#1fb457}
+
+  .contact{margin-top:24px;background:#16202a;border-radius:14px;padding:18px 16px;color:#fff}
+  .contact h3{font-size:12px;font-weight:700;margin-bottom:10px;color:#7fb4bd;letter-spacing:.02em}
+  .contact a{display:block;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:5px 0;direction:ltr;text-align:right}
+  .contact a span{color:#8fa3ad;font-weight:400;font-size:12px;direction:rtl;display:inline-block;min-width:52px}
+
+  footer{margin-top:20px;padding-top:14px;border-top:1px solid #e6ebee;
+         display:flex;justify-content:space-between;font-size:10.5px;color:#93a1a9}
+  footer .l{direction:ltr;letter-spacing:.12em}
+
+  @media(min-width:560px){
+    body{padding:32px 20px 48px}
+    .inner{padding:30px 30px 34px}
+    h1{font-size:27px}
+    .meta div{flex:1 1 0}
+    .works{display:grid;grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"></div>
+  <div class="inner">
+
+    <header class="top">
+      <div class="brand">Ebda3 Studio<span>استوديو إبداع · تصميم ومونتاج</span></div>
+      <div class="doc">عرض سعر<span>QUOTATION</span></div>
+    </header>
+
+    <h1>فصل الخلفية وإخراج فيديو ألفا للهولوجرام</h1>
+    <p class="lead">فيديو بخلفية شفافة جاهز للتشغيل على البروجيكتور، من غير أي شغل إضافي من ناحيتكم.</p>
+
+    <div class="meta">
+      <div><b>مقدَّم إلى</b><i>Quad Vision</i></div>
+      <div><b>التاريخ</b><i><span dir="ltr">16</span> ديسمبر <span dir="ltr">2026</span></i></div>
+      <div><b>العملة</b><i>جنيه مصري <span dir="ltr">(EGP)</span></i></div>
+    </div>
+
+    <h2>الأسعار</h2>
+    <table>
+      <thead>
+        <tr><th>البند</th><th>السعر</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>الدقيقة الأولى</td><td><span dir="ltr">600</span> <small>ج.م</small></td></tr>
+        <tr><td>كل دقيقة إضافية بعد الأولى</td><td><span dir="ltr">450</span> <small>ج.م</small></td></tr>
+        <tr class="total"><td>الحد الأدنى للمشروع</td><td><span dir="ltr">1,200</span> <small>ج.م</small></td></tr>
+      </tbody>
+    </table>
+    <p class="example">مثال: فيديو مدته <span dir="ltr">3</span> دقايق = <span dir="ltr">600</span> + (<span dir="ltr">450</span> × <span dir="ltr">2</span>) = <b><span dir="ltr">1,500</span> ج.م</b></p>
+
+    <h2>اللي بيشمله العرض</h2>
+    <ul class="inc">
+      <li><svg width="16" height="16" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="7.5" fill="#0e7c86"/><path d="M4.2 7.7l2.2 2.2 4.4-4.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div>تسليم فيديو ألفا بخلفية شفافة بصيغة <span dir="ltr">WebM</span> أو <span dir="ltr">ProRes</span></div></li>
+      <li><svg width="16" height="16" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="7.5" fill="#0e7c86"/><path d="M4.2 7.7l2.2 2.2 4.4-4.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div>قص نضيف من غير هالة حول الحواف</div></li>
+      <li><svg width="16" height="16" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="7.5" fill="#0e7c86"/><path d="M4.2 7.7l2.2 2.2 4.4-4.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div>جاهز للتشغيل على البروجيكتور على طول</div></li>
+      <li><svg width="16" height="16" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="7.5" fill="#0e7c86"/><path d="M4.2 7.7l2.2 2.2 4.4-4.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div>تسليم <span dir="ltr">24–48</span> ساعة للمشروع القصير</div></li>
+      <li class="wide"><svg width="16" height="16" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="7.5" fill="#0e7c86"/><path d="M4.2 7.7l2.2 2.2 4.4-4.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><em>تعديلات مجانية:</em> أي تعديل على نفس الفيديو من غير أي مقابل</div></li>
+    </ul>
+
+    <h2>خطوات الشغل</h2>
+    <ol class="steps">
+      <li><span class="n"><span dir="ltr">1</span></span><div>تبعتلنا الفيديو الأصلي بالخلفية اللي عندك.</div></li>
+      <li><span class="n"><span dir="ltr">2</span></span><div>نفصل الخلفية ونطلع فيديو الألفا.</div></li>
+      <li><span class="n"><span dir="ltr">3</span></span><div>تستلم الملف جاهز للبروجيكتور.</div></li>
+    </ol>
+
+    <h2>شغلنا</h2>
+    <div class="works">
+      <a class="work" href="https://emad-portfolio-36c.pages.dev/video/" target="_blank" rel="noopener"><span>فيديو ومونتاج<small>ريلز وإعلانات ومونتاج</small></span><span class="arrow">←</span></a>
+      <a class="work" href="https://emad-portfolio-36c.pages.dev/design/" target="_blank" rel="noopener"><span>تصميمات وهويات<small>بوستات ولوجو ومنيوهات</small></span><span class="arrow">←</span></a>
+      <a class="work" href="https://emad-portfolio-36c.pages.dev/spaces/" target="_blank" rel="noopener"><span>مساحات ولفة ٣٦٠<small>عرض المساحات والمشروعات</small></span><span class="arrow">←</span></a>
+      <a class="work" href="https://emad-portfolio-36c.pages.dev/en/" target="_blank" rel="noopener"><span>English portfolio<small>Our work in English</small></span><span class="arrow">←</span></a>
+    </div>
+
+    <p class="cta">لو حابب نبدأ أو عندك أي سؤال، كلمني على واتساب على طول.</p>
+    <a class="wa" href="https://wa.me/201068998200" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.05c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.04.24-3.5-.73-2.96-1.17-4.82-4.22-4.97-4.42-.14-.19-1.17-1.56-1.17-2.98 0-1.42.75-2.12 1.01-2.41.26-.29.56-.36.75-.36.19 0 .39 0 .55.01.18.01.42-.07.65.5.24.58.83 2 .9 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.73-.85.93-1.14.19-.29.39-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.13.07.75-.17 1.43z"/></svg>
+      <span>اتكلم معايا على واتساب</span>
+    </a>
+
+    <div class="contact">
+      <h3>للتواصل</h3>
+      <a href="tel:+201150857626"><span>موبايل</span> 0115 085 7626</a>
+      <a href="tel:+201022176996"><span>موبايل</span> 0102 217 6996</a>
+      <a href="mailto:e9093384@gmail.com"><span>إيميل</span> e9093384@gmail.com</a>
+    </div>
+
+    <footer>
+      <div class="l">EBDA3 STUDIO</div>
+      <div>كل الأسعار بالجنيه المصري</div>
+    </footer>
+  </div>
+</div>
+</body>
+</html>
