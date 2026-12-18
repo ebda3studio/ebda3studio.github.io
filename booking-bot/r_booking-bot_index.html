@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#075e54">
+<title>استوديو إبداع — حجز موعد</title>
+<meta name="description" content="احجز موعدك مع استوديو إبداع في دقيقة: اختار الخدمة واليوم والساعة وسيب اسمك ورقمك.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23075e54'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%D8%A5%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --wa-green:#075e54;
+    --wa-green-2:#128c7e;
+    --wa-light:#25d366;
+    --chat-bg:#efeae2;
+    --out:#dcf8c6;
+    --in:#ffffff;
+    --txt:#111b21;
+    --muted:#667781;
+    --tick:#53bdeb;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Helvetica Neue",Arial,sans-serif;
+    background:#0b141a;
+    color:var(--txt);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .phone{
+    width:100%;
+    max-width:460px;
+    height:100dvh;
+    max-height:900px;
+    display:flex;
+    flex-direction:column;
+    background:var(--chat-bg);
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 10px 40px rgba(0,0,0,.45);
+  }
+  @media (min-width:520px){ .phone{border-radius:16px} }
+
+  /* ---------- header ---------- */
+  header{
+    background:var(--wa-green);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 12px;
+    padding-top:max(10px,env(safe-area-inset-top));
+    flex:0 0 auto;
+    z-index:3;
+  }
+  .back{font-size:20px;line-height:1;opacity:.9;width:14px}
+  .avatar{
+    width:40px;height:40px;border-radius:50%;
+    background:linear-gradient(145deg,#25d366,#0b7d5f);
+    display:grid;place-items:center;
+    font-weight:700;font-size:20px;color:#fff;
+    flex:0 0 auto;
+  }
+  .who{flex:1;min-width:0}
+  .who .name{font-size:16px;font-weight:600;display:flex;align-items:center;gap:5px}
+  .who .status{font-size:12px;opacity:.85}
+  .verified{width:14px;height:14px;fill:#25d366;background:#fff;border-radius:50%}
+  .hdr-icons{display:flex;gap:16px;font-size:17px;opacity:.9}
+
+  /* ---------- chat ---------- */
+  .chat{
+    flex:1 1 auto;
+    overflow-y:auto;
+    padding:12px 10px 6px;
+    background-color:var(--chat-bg);
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(0,0,0,.028) 1.5px, transparent 1.6px),
+      radial-gradient(circle at 70% 65%, rgba(0,0,0,.028) 1.5px, transparent 1.6px),
+      radial-gradient(circle at 45% 85%, rgba(0,0,0,.022) 1.5px, transparent 1.6px);
+    background-size:120px 120px,90px 90px,150px 150px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .day-sep{
+    text-align:center;
+    margin:6px auto 12px;
+    font-size:11.5px;
+    color:#54656f;
+    background:#e2ddd4;
+    border-radius:7px;
+    padding:4px 10px;
+    width:max-content;
+    box-shadow:0 1px 1px rgba(0,0,0,.08);
+  }
+  .row{display:flex;margin-bottom:6px}
+  .row.out{justify-content:flex-start}
+  .row.in{justify-content:flex-end}
+  .bubble{
+    max-width:82%;
+    background:var(--in);
+    border-radius:8px;
+    padding:6px 9px 18px;
+    position:relative;
+    font-size:14.5px;
+    line-height:1.55;
+    box-shadow:0 1px .5px rgba(0,0,0,.13);
+    word-wrap:break-word;
+    animation:pop .16s ease-out;
+  }
+  .row.out .bubble{background:var(--out)}
+  @keyframes pop{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}
+  .bubble .time{
+    position:absolute;bottom:3px;left:8px;
+    font-size:10.5px;color:var(--muted);
+    display:flex;align-items:center;gap:3px;
+  }
+  .bubble .time .ticks{color:var(--tick);font-size:11px;letter-spacing:-2px}
+  .bubble b{font-weight:700}
+  .bubble .sum{
+    margin-top:6px;
+    border-top:1px dashed rgba(0,0,0,.12);
+    padding-top:6px;
+    font-size:13.5px;
+  }
+  .bubble .sum div{display:flex;justify-content:space-between;gap:10px;padding:1.5px 0}
+  .bubble .sum span:first-child{color:var(--muted)}
+
+  .typing{display:flex;gap:4px;align-items:center;padding:11px 12px 11px;width:56px;background:var(--in);border-radius:8px;box-shadow:0 1px .5px rgba(0,0,0,.13)}
+  .typing i{width:7px;height:7px;border-radius:50%;background:#9aa6ac;display:block;animation:blink 1.2s infinite}
+  .typing i:nth-child(2){animation-delay:.2s}
+  .typing i:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,60%,100%{opacity:.35;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+
+  /* ---------- quick replies ---------- */
+  .chips{
+    flex:0 0 auto;
+    display:flex;
+    gap:6px;
+    overflow-x:auto;
+    padding:6px 10px;
+    background:var(--chat-bg);
+    scrollbar-width:none;
+  }
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;
+    background:#fff;
+    border:1px solid #d1d7db;
+    color:var(--wa-green-2);
+    font-size:13px;
+    font-family:inherit;
+    padding:7px 12px;
+    border-radius:16px;
+    cursor:pointer;
+    white-space:nowrap;
+    box-shadow:0 1px 1px rgba(0,0,0,.06);
+  }
+  .chip:active{background:#e9edef}
+
+  /* ---------- composer ---------- */
+  .composer{
+    flex:0 0 auto;
+    display:flex;
+    align-items:center;
+    gap:6px;
+    padding:6px 8px;
+    padding-bottom:max(6px,env(safe-area-inset-bottom));
+    background:transparent;
+  }
+  .composer .field{
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    background:#fff;
+    border-radius:22px;
+    padding:8px 12px;
+    box-shadow:0 1px 1px rgba(0,0,0,.08);
+  }
+  .composer .emoji{color:#54656f;font-size:20px;flex:0 0 auto;padding:0 2px}
+  .composer input{
+    flex:1;
+    border:0;
+    outline:0;
+    font-family:inherit;
+    font-size:15px;
+    background:transparent;
+    color:var(--txt);
+    min-width:0;
+  }
+  .composer input::placeholder{color:#8696a0}
+  .send{
+    width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--wa-green-2);
+    display:grid;place-items:center;
+    cursor:pointer;flex:0 0 auto;
+  }
+  .send svg{width:22px;height:22px;fill:#fff;transform:scaleX(-1)}
+  .send:active{background:#0e7566}
+
+  footer.demo{
+    flex:0 0 auto;
+    text-align:center;
+    font-size:10.5px;
+    color:#8a8f92;
+    padding:2px 0 6px;
+    background:var(--chat-bg);
+  }
+</style>
+</head>
+<body>
+<div class="phone" role="application" aria-label="محادثة حجز مع استوديو إبداع">
+
+  <header>
+    <span class="back" aria-hidden="true">›</span>
+    <div class="avatar" aria-hidden="true">إ</div>
+    <div class="who">
+      <div class="name">استوديو إبداع
+        <svg class="verified" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 2.1 3.3-.3.9 3.2 2.7 2-1.6 2.9 1 3.2-3.1 1.2-1.7 2.9-3.2-.8-2.9 1.7-2.2-2.6-3.2-.8.5-3.3L2 9.3l2.3-2.4-.2-3.3 3.3-.2L9.4 1z" opacity=".25"/><path d="M12 2.2l2.2 1.8 2.8-.3.8 2.7 2.3 1.7-1.4 2.5.9 2.7-2.6 1-1.5 2.5-2.7-.7-2.5 1.4-1.9-2.2-2.7-.7.4-2.8L3 9.6l2-2-.2-2.8 2.8-.2z"/><path d="M10.6 15.4l-2.8-2.8 1.2-1.2 1.6 1.6 4-4 1.2 1.2z" fill="#fff"/></svg>
+      </div>
+      <div class="status" id="status">متصل الآن</div>
+    </div>
+    <div class="hdr-icons" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="#fff"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11z"/></svg>
+      <span>⋮</span>
+    </div>
+  </header>
+
+  <main class="chat" id="chat" aria-live="polite">
+    <div class="day-sep">النهاردة</div>
+  </main>
+
+  <div class="chips" id="chips"></div>
+
+  <form class="composer" id="composer" autocomplete="off">
+    <span class="emoji" aria-hidden="true">😊</span>
+    <div class="field">
+      <input id="input" type="text" placeholder="اكتب رسالة" aria-label="اكتب رسالة" enterkeyhint="send">
+    </div>
+    <button class="send" type="submit" aria-label="إرسال">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+    </button>
+  </form>
+
+  <footer class="demo">استوديو إبداع · نموذج تجريبي للمحادثة</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var chat    = document.getElementById('chat');
+  var input   = document.getElementById('input');
+  var form    = document.getElementById('composer');
+  var chipsEl = document.getElementById('chips');
+  var statusEl= document.getElementById('status');
+
+  /* ---------------- data ---------------- */
+  var SERVICES = [
+    'منيو QR', 'تصميمات سوشيال ميديا', 'ريلز وفيديو منتج',
+    'لوجو وهوية بصرية', 'صفحة ويب', 'واتساب بزنس', 'تحسين جوجل ماب'
+  ];
+  var SLOTS = ['11:00 ص','12:00 م','1:00 م','3:00 م','5:00 م','7:00 م'];
+  var WEEKDAYS = [
+    {ar:'الأحد', en:'sunday',    idx:0},
+    {ar:'الاتنين', en:'monday',  idx:1},
+    {ar:'التلات', en:'tuesday',  idx:2},
+    {ar:'الأربع', en:'wednesday',idx:3},
+    {ar:'الخميس', en:'thursday', idx:4},
+    {ar:'الجمعة', en:'friday',   idx:5},
+    {ar:'السبت', en:'saturday',  idx:6}
+  ];
+
+  var state = 'welcome';   // welcome | service | day | time | name | phone | done
+  var booking = {service:'', day:'', date:null, time:'', name:'', phone:''};
+
+  /* ---------------- helpers ---------------- */
+  function nowTime(){
+    var d = new Date();
+    var h = d.getHours(), m = d.getMinutes();
+    var ap = h < 12 ? 'ص' : 'م';
+    var hh = h % 12; if(hh === 0) hh = 12;
+    return hh + ':' + (m < 10 ? '0'+m : m) + ' ' + ap;
+  }
+
+  function norm(s){
+    return (s || '').toString()
+      .replace(/[\u064B-\u0652\u0640]/g,'')      // diacritics + tatweel
+      .replace(/[أإآٱ]/g,'ا')
+      .replace(/ى/g,'ي')
+      .replace(/ة/g,'ه')
+      .replace(/[^\p{L}\p{N}\s+]/gu,' ')
+      .replace(/\s+/g,' ')
+      .trim()
+      .toLowerCase();
+  }
+
+  function scrollDown(){
+    requestAnimationFrame(function(){ chat.scrollTop = chat.scrollHeight + 400; });
+  }
+
+  function addRow(who, html){
+    var row = document.createElement('div');
+    row.className = 'row ' + who;
+    var b = document.createElement('div');
+    b.className = 'bubble';
+    b.innerHTML = html +
+      '<span class="time">' + nowTime() +
+      (who === 'out' ? ' <span class="ticks">✓✓</span>' : '') + '</span>';
+    row.appendChild(b);
+    chat.appendChild(row);
+    scrollDown();
+    return row;
+  }
+
+  function typing(){
+    var row = document.createElement('div');
+    row.className = 'row in';
+    row.innerHTML = '<div class="typing"><i></i><i></i><i></i></div>';
+    chat.appendChild(row);
+    scrollDown();
+    return row;
+  }
+
+  function setChips(list){
+    chipsEl.innerHTML = '';
+    if(!list || !list.length){ return; }
+    list.forEach(function(label){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip';
+      b.textContent = label;
+      b.addEventListener('click', function(){ send(label); });
+      chipsEl.appendChild(b);
+    });
+    chipsEl.scrollLeft = 0;
+  }
+
+  function bot(html, chips, delay){
+    var t = typing();
+    var d = delay == null ? Math.min(1100, 380 + html.replace(/<[^>]+>/g,'').length * 8) : delay;
+    setTimeout(function(){
+      t.remove();
+      addRow('in', html);
+      setChips(chips);
+    }, d);
+  }
+
+  function fmtDate(d){
+    try{
+      return new Intl.DateTimeFormat('ar-EG',{weekday:'long', day:'numeric', month:'long'}).format(d);
+    }catch(e){
+      return d.toDateString();
+    }
+  }
+
+  function dateFor(label){
+    var t = new Date();
+    t.setHours(0,0,0,0);
+    var n = norm(label);
+    if(n.indexOf('بكره') > -1 || n.indexOf('غدا') > -1 || n.indexOf('tomorrow') > -1){
+      t.setDate(t.getDate()+1); return t;
+    }
+    if(n.indexOf('النهارده') > -1 || n.indexOf('اليوم') > -1 || n.indexOf('today') > -1){
+      return t;
+    }
+    for(var i=0;i<WEEKDAYS.length;i++){
+      var w = WEEKDAYS[i];
+      if(n.indexOf(norm(w.ar)) > -1 || n.indexOf(w.en) > -1){
+        var diff = (w.idx - t.getDay() + 7) % 7;
+        if(diff === 0) diff = 7;             // same weekday = next week
+        t.setDate(t.getDate()+diff);
+        return t;
+      }
+    }
+    return null;
+  }
+
+  /* ---------------- flow ---------------- */
+  var WELCOME_CHIPS = ['احجز موعد', 'الخدمات', 'الأسعار', 'العنوان'];
+
+  function welcome(){
+    state = 'welcome';
+    bot('أهلاً بيك في <b>استوديو إبداع</b> 👋<br>معاك مساعد الحجز. أقدر أحجزلك موعد في دقيقة: ' +
+        'اختار الخدمة واليوم والساعة، وسيب اسمك ورقمك.<br>تحب نبدأ؟',
+        WELCOME_CHIPS);
+  }
+
+  function askService(){
+    state = 'service';
+    bot('تحت أمرك 😊 <b>الخدمة إيه؟</b><br>اختار من اللي تحت أو اكتب اللي محتاجه.',
+        SERVICES.slice(0,4).concat(['الخدمات']));
+  }
+
+  function askDay(){
+    state = 'day';
+    bot('تمام، <b>' + booking.service + '</b> ✅<br><b>اليوم إيه؟</b> النهاردة، بكرة، أو أي يوم في الأسبوع.',
+        ['النهاردة','بكرة','السبت','الأحد','التلات']);
+  }
+
+  function askTime(){
+    state = 'time';
+    bot('يوم <b>' + booking.day + '</b> تمام 📅<br><b>الساعة كام؟</b> المواعيد المتاحة:',
+        SLOTS.slice(0,4));
+  }
+
+  function askName(){
+    state = 'name';
+    bot('آخر خطوتين 🙌<br><b>الاسم؟</b>', []);
+  }
+
+  function askPhone(){
+    state = 'phone';
+    bot('تشرفنا يا <b>' + booking.name + '</b> 👏<br><b>رقم الموبايل</b> عشان نأكد الحجز؟', []);
+  }
+
+  function confirm(){
+    state = 'done';
+    var d = booking.date ? fmtDate(booking.date) : booking.day;
+    bot('تم تأكيد حجزك ✅<br>هنكلمك على الرقم اللي سيبته قبل الميعاد للتأكيد النهائي.' +
+        '<div class="sum">' +
+        '<div><span>الخدمة</span><span>' + booking.service + '</span></div>' +
+        '<div><span>اليوم</span><span>' + d + '</span></div>' +
+        '<div><span>الساعة</span><span>' + booking.time + '</span></div>' +
+        '<div><span>الاسم</span><span>' + booking.name + '</span></div>' +
+        '<div><span>الموبايل</span><span>' + booking.phone + '</span></div>' +
+        '</div>',
+        ['حجز تاني', 'العنوان', 'الأسعار']);
+  }
+
+  /* ---------------- intents ---------------- */
+  function intent(n){
+    if(/^(حجز|احجز|احجزلي|موعد|ميعاد|معاد|بوك|book|booking|appoint|reserve|reservation)/.test(n)) return 'book';
+    if(n.indexOf('حجز') > -1 || n.indexOf('موعد') > -1 || n.indexOf('ميعاد') > -1 ||
+       n.indexOf('book') > -1 || n.indexOf('appoint') > -1) return 'book';
+    if(n.indexOf('سعر') > -1 || n.indexOf('اسعار') > -1 || n.indexOf('بكام') > -1 ||
+       n.indexOf('كام') > -1 || n.indexOf('price') > -1 || n.indexOf('cost') > -1 ||
+       n.indexOf('pricing') > -1 || n.indexOf('offer') > -1 || n.indexOf('خصم') > -1) return 'price';
+    if(n.indexOf('عنوان') > -1 || n.indexOf('فين') > -1 || n.indexOf('مكان') > -1 ||
+       n.indexOf('فرع') > -1 || n.indexOf('location') > -1 || n.indexOf('address') > -1 ||
+       n.indexOf('where') > -1) return 'address';
+    if(n.indexOf('خدمات') > -1 || n.indexOf('بتعملوا') > -1 || n.indexOf('service') > -1 ||
+       n.indexOf('services') > -1) return 'services';
+    if(n.indexOf('مواعيد العمل') > -1 || n.indexOf('ساعات العمل') > -1 || n.indexOf('بتفتحوا') > -1 ||
+       n.indexOf('hours') > -1 || n.indexOf('open') > -1) return 'hours';
+    if(n.indexOf('شكرا') > -1 || n.indexOf('تسلم') > -1 || n.indexOf('thank') > -1 ||
+       n.indexOf('thanks') > -1) return 'thanks';
+    if(n === 'سلام' || n.indexOf('ازيك') > -1 || n.indexOf('مرحبا') > -1 || n.indexOf('اهلا') > -1 ||
+       n.indexOf('هاي') > -1 || n === 'hi' || n.indexOf('hello') > -1 || n.indexOf('hey') > -1) return 'hello';
+    return null;
+  }
+
+  function answer(intentName, chips){
+    if(intentName === 'price'){
+      bot('الأسعار بتتحدد على حسب حجم الشغل والتفاصيل، وبنقولها في المحادثة بعد ما نعرف المطلوب بالظبط.' +
+          '<br>تحب نحجزلك مكالمة سريعة نحدد فيها كل حاجة؟', ['احجز موعد', 'الخدمات']);
+      return true;
+    }
+    if(intentName === 'address'){
+      bot('إحنا في <b>المنصورة</b>، والشغل كله بنعمله أونلاين ونسلّمه على واتساب، فتقدر تشتغل معانا من أي مكان في مصر أو برّه.' +
+          '<br>تحب نبدأ حجز؟', ['احجز موعد', 'الخدمات']);
+      return true;
+    }
+    if(intentName === 'services'){
+      bot('<b>الخدمات اللي بنعملها:</b><br>• ' + SERVICES.join('<br>• ') +
+          '<br><br>تحب نبدأ بإيه؟', SERVICES.slice(0,4));
+      return true;
+    }
+    if(intentName === 'hours'){
+      bot('بنرد على الرسايل من <b>10 ص</b> لـ <b>8 م</b> كل يوم ما عدا الجمعة.<br>تحب نبدأ حجز؟', ['احجز موعد']);
+      return true;
+    }
+    if(intentName === 'thanks'){
+      bot('العفو 🌿 تحت أمرك في أي وقت.<br>لو حبيت تحجز موعد أنا موجود.', ['احجز موعد']);
+      return true;
+    }
+    if(intentName === 'hello'){
+      welcome();
+      return true;
+    }
+    if(intentName === 'book'){
+      askService();
+      return true;
+    }
+    return false;
+  }
+
+  /* ---------------- router ---------------- */
+  function send(raw){
+    var text = (raw || '').trim();
+    if(!text) return;
+    addRow('out', text.replace(/[<>&]/g, function(c){ return {'<':'&lt;','>':'&gt;','&':'&amp;'}[c]; }));
+    input.value = '';
+    setChips([]);
+    var n = norm(text);
+
+    // restart
+    if(n.indexOf('حجز تاني') > -1 || n.indexOf('من الاول') > -1 || n.indexOf('restart') > -1 || n.indexOf('ابدأ من جديد') > -1){
+      booking = {service:'', day:'', date:null, time:'', name:'', phone:''};
+      askService();
+      return;
+    }
+
+    var it = intent(n);
+
+    if(state === 'service' || state === 'welcome' || state === 'done'){
+      if(it && it !== 'book' && answer(it)) return;
+      // a service pick or free text naming a service
+      var picked = SERVICES.filter(function(s){ return n.indexOf(norm(s)) > -1; })[0];
+      if(picked){ booking.service = picked; askDay(); return; }
+      if(text.length <= 40 && state !== 'welcome'){
+        booking.service = text; askDay(); return;
+      }
+      if(state === 'done' && it === 'book'){ askService(); return; }
+      if(it === 'book'){ askService(); return; }
+      welcome();
+      return;
+    }
+
+    if(state === 'day'){
+      if(it && it !== 'book' && answer(it)) return;
+      var d = dateFor(text);
+      if(d){ booking.date = d; booking.day = fmtDate(d); askTime(); return; }
+      bot('معلش، مش فاهم اليوم ده 🤔<br>اكتب النهاردة، بكرة، أو اسم اليوم زي السبت أو التلات.',
+          ['النهاردة','بكرة','السبت','الأحد']);
+      return;
+    }
+
+    if(state === 'time'){
+      if(it && it !== 'book' && answer(it)) return;
+      var slot = SLOTS.filter(function(s){ return norm(s) === n; })[0];
+      if(!slot){
+        var digits = n.match(/(\d{1,2})\s*:?\s*(\d{2})?\s*(ص|م|am|pm)?/);
+        if(digits){
+          var hh = parseInt(digits[1],10);
+          if(hh >= 1 && hh <= 12){
+            var mm = digits[2] || '00';
+            var ap = (digits[3] || '').replace('am','ص').replace('pm','م');
+            slot = hh + ':' + mm + (ap ? ' ' + ap : '');
+          }
+        }
+      }
+      if(slot){ booking.time = slot; askName(); return; }
+      bot('المواعيد المتاحة: ' + SLOTS.join(' · ') + '<br>اختار واحد منهم أو اكتب الساعة اللي تناسبك.',
+          SLOTS.slice(0,4));
+      return;
+    }
+
+    if(state === 'name'){
+      if(it && it !== 'book' && answer(it)) return;
+      if(/[\p{L}]{2,}/u.test(text)){ booking.name = text; askPhone(); return; }
+      bot('اكتب الاسم من فضلك 🙏', []);
+      return;
+    }
+
+    if(state === 'phone'){
+      var digitsOnly = text.replace(/[^\d+]/g,'');
+      var ok = /^(01\d{9}|\+201\d{9}|201\d{9})$/.test(digitsOnly);
+      if(ok){ booking.phone = digitsOnly; confirm(); return; }
+      bot('الرقم شكله مش مظبوط 🤔<br>اكتب رقم مصري زي 01012345678 أو ‎+201012345678.',
+          []);
+      return;
+    }
+
+    welcome();
+  }
+
+  /* ---------------- start ---------------- */
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    send(input.value);
+  });
+
+  setTimeout(function(){
+    addRow('in', 'أهلاً بيك في <b>استوديو إبداع</b> 👋<br>معاك مساعد الحجز. أقدر أحجزلك موعد في دقيقة: ' +
+      'اختار الخدمة واليوم والساعة، وسيب اسمك ورقمك.<br>تحب نبدأ؟');
+    setChips(WELCOME_CHIPS);
+    statusEl.textContent = 'متصل الآن';
+  }, 500);
+
+  window.__bot = {send:send, get state(){return state;}};
+})();
+</script>
+</body>
+</html>
