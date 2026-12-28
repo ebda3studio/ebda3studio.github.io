@@ -1,0 +1,1450 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="navy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work — Emad Mahmoud / Ebda3 Studio</title>
+<meta name="description" content="113 projects and design samples from Ebda3 Studio: interior and exterior renders, hologram scenes, identity, menus, QR cards, websites and reels. Delivered client work and studio samples, all made in-house.">
+<meta name="theme-color" content="#0B1B2B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://ebda3studio.github.io/en/works/">
+<link rel="alternate" hreflang="ar" href="https://ebda3studio.github.io/portfolio/">
+<link rel="alternate" hreflang="en" href="https://ebda3studio.github.io/en/works/">
+<meta property="og:site_name" content="Emad Mahmoud — Ebda3 Studio">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ebda3studio.github.io/en/works/">
+<meta property="og:title" content="Work — Emad Mahmoud / Ebda3 Studio">
+<meta property="og:description" content="113 projects and design samples: renders, hologram scenes, identity, menus, websites and reels.">
+<meta property="og:image" content="https://ebda3studio.pages.dev/assets/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 92,28 92,72 50,96 8,72 8,28' fill='%230B1B2B' stroke='%232DD4BF' stroke-width='6'/%3E%3Ctext x='50' y='68' font-size='46' text-anchor='middle' fill='%232DD4BF' font-family='sans-serif'%3EE%3C/text%3E%3C/svg%3E">
+<meta property="twitter:image" content="https://ebda3studio.pages.dev/assets/og.png">
+<style>
+
+:root{
+  --bg:#090710;
+  --bg-2:#0b0914;
+  --card:rgba(21,16,38,.66);
+  --card-solid:#151026;
+  --card-grad:linear-gradient(180deg,rgba(21,16,38,.9),rgba(13,10,26,.7));
+  --card-flat:rgba(21,16,38,.55);
+  --input-bg:rgba(9,7,16,.6);
+  --cover-bg:#100c1c;
+  --line:rgba(var(--white-rgb),.08);
+  --line-2:rgba(var(--white-rgb),.14);
+  --gold:#F5C518;
+  --gold-rgb:245,197,24;
+  --gold-2:#FFE08A;
+  --gold-3:#D99414;
+  --purple:#7C3AED;
+  --purple-2:#A855F7;
+  --purple-rgb:124,58,237;
+  --teal:#10B981;
+  --text:#F3F4F6;
+  --muted:#A7A2BA;
+  --radius:20px;
+  --radius-sm:12px;
+  --shadow:0 18px 50px -22px rgba(0,0,0,.9);
+  --text-2:#CFC9DE;
+  --muted-2:#7C7691;
+  --white-rgb:255,255,255;
+  --sun:#F2B705;
+  --header-bg:rgba(9,7,16,.82);
+  --header-bg-2:rgba(9,7,16,.94);
+  --glass:rgba(11,9,20,.9);
+  --alt-bg:linear-gradient(180deg,rgba(11,9,20,.86),rgba(9,7,16,.2));
+  --glow-gold:0 0 0 1px rgba(var(--gold-rgb),.35), 0 10px 40px -12px rgba(var(--gold-rgb),.35);
+  --glow-purple:0 10px 40px -14px rgba(var(--purple-rgb),.6);
+  --font-head:'Cairo','Tajawal',system-ui,sans-serif;
+  --font-body:'Tajawal','Cairo',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-body);
+  font-size:17px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 88% -8%, rgba(var(--purple-rgb),.28), transparent 62%),
+    radial-gradient(760px 460px at 6% 12%, rgba(var(--gold-rgb),.10), transparent 60%),
+    radial-gradient(900px 600px at 50% 110%, rgba(var(--purple-rgb),.18), transparent 65%),
+    var(--bg);
+}
+#bg-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.85}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.25;margin:0;font-weight:800;letter-spacing:-.2px}
+p{margin:0}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:24px}
+.grad-gold{
+  background:linear-gradient(100deg,var(--gold-2),var(--gold) 45%,var(--gold-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+::selection{background:rgba(var(--gold-rgb),.3);color:#fff}
+
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:14px 24px;border-radius:999px;border:1px solid transparent;
+  font-family:var(--font-head);font-weight:700;font-size:15.5px;
+  cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease;
+  white-space:nowrap;
+}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-sm{padding:10px 18px;font-size:14px}
+.btn-gold{background:linear-gradient(120deg,var(--gold-2),var(--gold) 55%,var(--gold-3));color:#17120a;box-shadow:0 12px 30px -14px rgba(var(--gold-rgb),.8)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 40px -14px rgba(var(--gold-rgb),.9)}
+.btn-purple{background:linear-gradient(120deg,var(--purple-2),var(--purple));color:#fff;box-shadow:var(--glow-purple)}
+.btn-purple:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(var(--white-rgb),.04);border-color:var(--line-2);color:var(--text)}
+.btn-ghost:hover{border-color:rgba(var(--gold-rgb),.55);color:var(--gold-2)}
+.wa{position:relative}
+
+
+.site-header{
+  position:fixed;inset-inline:0;top:0;z-index:60;
+  background:var(--header-bg);backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+  transition:background .3s ease,border-color .3s ease;
+}
+.site-header.scrolled{background:var(--header-bg-2);border-color:rgba(var(--gold-rgb),.18)}
+.header-inner{display:flex;align-items:center;gap:18px;height:72px}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:40px;height:40px;display:block;filter:drop-shadow(0 0 12px rgba(var(--gold-rgb),.35))}
+.brand-mark svg{width:100%;height:100%}
+.brand-mark.small{width:30px;height:30px}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-family:var(--font-head);font-size:20px;letter-spacing:-.3px}
+.brand-text em{font-style:normal;font-size:11.5px;color:var(--muted);letter-spacing:.2px}
+.nav{display:flex;align-items:center;gap:4px;margin-inline-start:auto}
+.nav a{
+  padding:9px 14px;border-radius:999px;font-family:var(--font-head);font-weight:600;font-size:14.5px;
+  color:var(--text-2);transition:background .2s,color .2s;
+}
+.nav a:hover{background:rgba(var(--white-rgb),.06);color:#fff}
+.nav a.active{background:linear-gradient(120deg,rgba(var(--gold-rgb),.18),rgba(var(--purple-rgb),.22));color:var(--gold-2);box-shadow:inset 0 0 0 1px rgba(var(--gold-rgb),.3)}
+.header-actions{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line-2);background:rgba(var(--white-rgb),.04);flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--text);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+
+.chapters{
+  position:fixed;inset-inline:0;top:72px;z-index:55;height:46px;
+  background:var(--glass);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.chapters-inner{display:flex;align-items:center;gap:16px;height:46px}
+.ch-current{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-size:13px;color:var(--gold-2);flex:none}
+.ch-current b{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 6px;border-radius:7px;background:rgba(var(--gold-rgb),.14);border:1px solid rgba(var(--gold-rgb),.35);font-size:12px}
+.ch-current i{font-style:normal;color:var(--text-2)}
+.ch-track{position:relative;flex:1;height:6px;border-radius:99px;background:rgba(var(--white-rgb),.07);overflow:hidden}
+.ch-fill{position:absolute;inset-block:0;inset-inline-start:0;width:0;border-radius:99px;background:linear-gradient(90deg,var(--purple),var(--gold));box-shadow:0 0 18px rgba(var(--gold-rgb),.5);transition:width .12s linear}
+.ch-ticks{position:absolute;inset:0}
+.ch-ticks span{position:absolute;top:50%;width:3px;height:3px;border-radius:50%;background:rgba(var(--white-rgb),.35);transform:translate(-50%,-50%)}
+.ch-ticks span.on{background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.ch-pct{font-family:var(--font-head);font-size:12.5px;color:var(--muted);flex:none;min-width:46px;text-align:end}
+.ch-pct b{color:var(--gold-2);font-weight:700}
+
+
+main{padding-top:88px}
+.section{position:relative;padding:92px 0}
+.section-alt{background:var(--alt-bg);border-block:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:44px}
+.eyebrow{
+  display:inline-block;font-family:var(--font-head);font-size:12.5px;font-weight:700;letter-spacing:.6px;
+  color:var(--gold-2);background:rgba(var(--gold-rgb),.09);border:1px solid rgba(var(--gold-rgb),.25);
+  padding:6px 14px;border-radius:99px;margin-bottom:18px;
+}
+.sec-head h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:17px}
+
+
+.hero{padding:54px 0 84px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:9px;padding:7px 16px;border-radius:99px;
+  background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.3);
+  color:var(--text-2);font-size:13px;font-family:var(--font-head);font-weight:600;margin-bottom:22px;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(16,185,129,.16);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(38px,5.6vw,68px);letter-spacing:-1.4px;margin-bottom:20px}
+.lead{color:var(--text-2);font-size:18px;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 36px}
+.hero-price{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:9px 16px;border-radius:99px;background:rgba(var(--gold-rgb),.09);border:1px solid rgba(var(--gold-rgb),.28);font-size:13.5px;color:var(--text-2)}
+.hero-price b{font-family:var(--font-head);color:var(--gold);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0}
+.stats div{
+  background:var(--card-grad);
+  border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:center;
+  transition:border-color .25s,transform .25s;
+}
+.stats div:hover{border-color:rgba(var(--gold-rgb),.4);transform:translateY(-3px)}
+.stats dt{font-family:var(--font-head);font-size:19px;font-weight:800;color:var(--gold);line-height:1.3}
+.stats dd{margin:4px 0 0;font-size:12.5px;color:var(--muted);line-height:1.45}
+
+
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:440px}
+.orbit{
+  position:absolute;width:min(430px,88%);aspect-ratio:1;border-radius:50%;
+  border:1.5px dashed rgba(var(--gold-rgb),.35);
+  animation:spin 34s linear infinite;
+}
+.orbit::after{
+  content:"";position:absolute;inset:12%;border-radius:50%;
+  border:1px solid rgba(var(--purple-rgb),.35);
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hex-stage{position:relative;width:min(300px,74%);filter:drop-shadow(0 24px 60px rgba(var(--purple-rgb),.45))}
+.hex-main{width:100%;height:auto;animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.float-chip{
+  position:absolute;padding:8px 14px;border-radius:12px;font-family:var(--font-head);font-size:13px;font-weight:700;
+  background:var(--card-solid);border:1px solid rgba(var(--gold-rgb),.3);color:var(--gold-2);
+  box-shadow:0 10px 26px -14px rgba(0,0,0,.9);animation:float 6s ease-in-out infinite;
+}
+.float-chip.c1{top:6%;inset-inline-start:2%;animation-delay:.4s}
+.float-chip.c2{top:24%;inset-inline-end:0;color:var(--text-2);border-color:rgba(168,85,247,.45)}
+.float-chip.c3{bottom:20%;inset-inline-start:0;color:var(--text-2);border-color:rgba(168,85,247,.45);animation-delay:1.1s}
+.float-chip.c4{bottom:6%;inset-inline-end:6%;animation-delay:1.7s}
+.float-chip.c5{top:52%;inset-inline-start:-4%;animation-delay:2.2s}
+.fc-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-inline-end:6px;vertical-align:middle}
+.visual-caption{
+  position:absolute;bottom:-6px;font-size:12.5px;color:var(--muted);letter-spacing:.3px;
+  font-family:var(--font-head);
+}
+
+
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.tab{
+  padding:11px 18px;border-radius:99px;border:1px solid var(--line-2);
+  background:rgba(var(--white-rgb),.035);font-family:var(--font-head);font-weight:600;font-size:14.5px;
+  color:var(--text-2);cursor:pointer;transition:.22s;
+}
+.tab:hover{border-color:rgba(var(--gold-rgb),.45);color:#fff}
+.tab[aria-selected="true"]{
+  background:linear-gradient(120deg,rgba(var(--gold-rgb),.9),rgba(217,148,20,.95));color:#17120a;border-color:transparent;
+  box-shadow:0 12px 30px -16px rgba(var(--gold-rgb),.9);
+}
+.svc-panel{
+  position:relative;border-radius:26px;padding:34px;
+  background:linear-gradient(160deg,rgba(28,21,50,.85),rgba(13,10,26,.9));
+  border:1px solid rgba(var(--gold-rgb),.22);
+  box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:34px;
+}
+.svc-panel::before{
+  content:"";position:absolute;inset:-1px;border-radius:26px;pointer-events:none;
+  background:linear-gradient(120deg,rgba(var(--gold-rgb),.35),transparent 40%,rgba(var(--purple-rgb),.35));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;padding:1px;
+}
+.svc-title{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.svc-icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(140deg,rgba(var(--gold-rgb),.22),rgba(var(--purple-rgb),.3));
+  border:1px solid rgba(var(--gold-rgb),.3);color:var(--gold-2);font-size:20px;
+}
+.svc-title h3{font-size:24px}
+.svc-desc{color:var(--text-2);margin-bottom:18px}
+.svc-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px}
+.svc-list li{display:flex;gap:10px;font-size:15.5px;color:var(--text-2)}
+.svc-list li::before{content:"";width:8px;height:8px;margin-top:9px;border-radius:50%;flex:none;background:linear-gradient(140deg,var(--gold-2),var(--gold-3));box-shadow:0 0 10px rgba(var(--gold-rgb),.6)}
+.svc-side{display:flex;flex-direction:column;gap:16px}
+.svc-for{background:rgba(9,7,16,.55);border:1px solid var(--line);border-radius:16px;padding:18px}
+.svc-for h4{font-size:14px;color:var(--gold-2);margin-bottom:10px;letter-spacing:.3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;padding:6px 12px;border-radius:99px;background:rgba(var(--white-rgb),.05);border:1px solid var(--line);color:var(--text-2)}
+.svc-cta{margin-top:auto}
+.svc-cta .btn{width:100%}
+.svc-note{font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center}
+
+
+
+.svc-price{
+  display:flex;align-items:baseline;gap:9px;padding:14px 18px;border-radius:14px;
+  background:linear-gradient(120deg,rgba(var(--gold-rgb),.16),rgba(var(--purple-rgb),.16));
+  border:1px solid rgba(var(--gold-rgb),.32);
+}
+.svc-price span{font-size:12.5px;color:var(--text-2)}
+.svc-price b{font-family:var(--font-head);font-size:27px;line-height:1;color:var(--gold)}
+.svc-price em{font-style:normal;font-size:12.5px;color:var(--muted)}
+
+
+.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.price-card{
+  display:flex;flex-direction:column;gap:9px;padding:22px;border-radius:20px;
+  border:1px solid var(--line);background:var(--card-grad);
+  transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.price-card:hover{transform:translateY(-5px);border-color:rgba(var(--gold-rgb),.45);box-shadow:0 22px 44px -28px rgba(var(--gold-rgb),.5)}
+.pc-head{display:flex;align-items:center;gap:10px}
+.pc-icon{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex:none;
+  background:rgba(var(--gold-rgb),.13);border:1px solid rgba(var(--gold-rgb),.3);color:var(--gold-2);font-size:16px;
+}
+.pc-head h3{font-size:16.5px;line-height:1.35}
+.pc-unit{font-size:12.5px;color:var(--muted)}
+.pc-price{display:flex;align-items:baseline;gap:6px;margin-top:auto;padding-top:6px}
+.pc-price span{font-size:11.5px;color:var(--muted)}
+.pc-price b{
+  font-family:var(--font-head);font-size:31px;line-height:1;font-weight:900;
+  background:linear-gradient(100deg,var(--gold-2),var(--gold) 60%,var(--gold-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.pc-price em{font-style:normal;font-size:12px;color:var(--gold-2)}
+.pc-cta{
+  margin-top:10px;display:inline-flex;align-items:center;gap:6px;
+  font-family:var(--font-head);font-size:12.5px;font-weight:700;color:var(--text-2);
+  padding-top:9px;border-top:1px solid var(--line);transition:color .2s;
+}
+.pc-cta:hover{color:var(--gold-2)}
+.price-note{margin-top:20px;color:var(--muted);font-size:14px;text-align:center}
+
+@media (max-width:1080px){
+  .price-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+  .price-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .price-card{padding:16px}
+  .pc-head h3{font-size:15px}
+  .pc-price b{font-size:25px}
+  .svc-price b{font-size:23px}
+}
+
+
+.ba{
+  position:relative;height:clamp(260px,42vw,540px);border-radius:24px;overflow:hidden;
+  border:1px solid rgba(var(--gold-rgb),.3);box-shadow:var(--shadow);cursor:ew-resize;touch-action:none;
+  user-select:none;background:#0c0916;
+}
+.ba-layer{position:absolute;inset:0;overflow:hidden}
+.ba-layer img{width:100%;height:100%;object-fit:cover;object-position:center}
+.ba-after{clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0);z-index:2}
+.ba-before{clip-path:inset(0 0 0 var(--pos,50%));z-index:1}
+.ba-tag{
+  position:absolute;top:16px;z-index:4;pointer-events:none;
+  padding:7px 14px;border-radius:99px;font-family:var(--font-head);font-size:12.5px;font-weight:700;
+  background:var(--glass);border:1px solid var(--line-2);color:var(--text-2);backdrop-filter:blur(8px);
+}
+.ba-tag.after{left:16px;color:var(--gold-2);border-color:rgba(var(--gold-rgb),.4)}
+.ba-tag.before{right:16px;color:var(--text-2);border-color:rgba(168,85,247,.4)}
+.ba-handle{
+  position:absolute;top:0;bottom:0;inset-inline-start:var(--pos,50%);width:2px;background:linear-gradient(180deg,transparent,var(--gold),transparent);
+  transform:translateX(-50%);display:grid;place-items:center;
+}
+.ba-knob{
+  width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--gold-2),var(--gold-3));color:#17120a;
+  box-shadow:0 0 0 6px rgba(var(--gold-rgb),.16),0 10px 30px -10px rgba(var(--gold-rgb),.8);
+}
+.ba-knob svg{width:22px;height:22px}
+.ba-handle:focus-visible{outline:2px solid var(--gold-2);outline-offset:4px}
+.wire{position:absolute;inset:0;padding:64px 40px 40px;display:grid;gap:18px;opacity:.85}
+.wire-top{display:flex;align-items:center;gap:12px}
+.wire-logo{width:44px;height:44px;border:1.5px dashed rgba(168,85,247,.7);border-radius:10px}
+.wire-hero{display:grid;gap:10px}
+.wire-block{height:74px;border:1.5px dashed rgba(168,85,247,.5);border-radius:12px;background:rgba(168,85,247,.06)}
+.wire-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.wire-cell{height:64px;border:1.5px dashed rgba(var(--gold-rgb),.35);border-radius:10px;background:rgba(var(--gold-rgb),.05)}
+.wire-rows{display:grid;gap:9px}
+.wire-line{height:9px;border-radius:99px;background:rgba(var(--white-rgb),.13)}
+.wire-line.w40{width:40%}.wire-line.w55{width:55%}.wire-line.w65{width:65%}.wire-line.w70{width:70%}.wire-line.w75{width:75%}.wire-line.w80{width:80%}
+.ba-note{margin-top:18px;color:var(--muted);font-size:14.5px;text-align:center}
+
+
+.tools-note{color:var(--muted);font-size:15px;max-width:70ch;margin:-24px 0 26px}
+.tool-row{display:flex;flex-wrap:wrap;gap:12px}
+.tool{
+  font-family:var(--font-head);font-weight:700;font-size:14.5px;padding:12px 20px;border-radius:12px;
+  border:1px solid var(--line-2);background:rgba(var(--white-rgb),.04);transition:.25s;letter-spacing:.2px;
+}
+.tool:hover{transform:translateY(-3px)}
+.t-capcut{color:var(--text-2);border-color:rgba(0,229,255,.4);background:rgba(0,229,255,.07)}
+.t-pr{color:var(--text-2);border-color:rgba(153,102,255,.45);background:rgba(153,102,255,.08)}
+.t-ae{color:var(--text-2);border-color:rgba(153,102,255,.4);background:rgba(153,102,255,.07)}
+.t-ps{color:var(--text-2);border-color:rgba(49,168,255,.4);background:rgba(49,168,255,.07)}
+.t-ai{color:var(--text-2);border-color:rgba(255,154,0,.4);background:rgba(255,154,0,.07)}
+.t-bl{color:var(--text-2);border-color:rgba(234,118,0,.45);background:rgba(234,118,0,.08)}
+.t-fg{color:var(--text-2);border-color:rgba(162,89,255,.4);background:rgba(162,89,255,.07)}
+.t-cv{color:var(--text-2);border-color:rgba(0,196,204,.4);background:rgba(0,196,204,.07)}
+
+
+.works-bar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:26px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;flex:1}
+.filter{
+  padding:9px 16px;border-radius:99px;border:1px solid var(--line-2);background:rgba(var(--white-rgb),.035);
+  font-family:var(--font-head);font-size:13.5px;font-weight:600;color:var(--text-2);cursor:pointer;transition:.2s;
+}
+.filter:hover{border-color:rgba(var(--gold-rgb),.4)}
+.filter[aria-selected="true"]{background:rgba(var(--gold-rgb),.15);border-color:rgba(var(--gold-rgb),.55);color:var(--gold-2)}
+.search{position:relative;min-width:280px;flex:1 1 280px}
+.search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.search input{
+  width:100%;padding:12px 44px 12px 16px;border-radius:99px;border:1px solid var(--line-2);
+  background:var(--input-bg);color:var(--text);font-family:var(--font-body);font-size:14.5px;outline:none;transition:.2s;
+}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{border-color:rgba(var(--gold-rgb),.5);box-shadow:0 0 0 4px rgba(var(--gold-rgb),.08)}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.work{
+  position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  background:var(--card-grad);
+  transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+  display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);border-color:rgba(var(--gold-rgb),.45);box-shadow:0 24px 50px -26px rgba(var(--gold-rgb),.35)}
+.work-cover{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--cover-bg)}
+.work-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease,filter .4s}
+.work:hover .work-cover img{transform:scale(1.06)}
+.work-cat{
+  position:absolute;top:12px;inset-inline-start:12px;font-family:var(--font-head);font-size:11.5px;font-weight:700;
+  padding:5px 11px;border-radius:99px;background:rgba(9,7,16,.8);border:1px solid rgba(var(--gold-rgb),.35);color:var(--gold-2);
+  backdrop-filter:blur(6px);
+}
+.work-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work-body h3{font-size:17px;line-height:1.4}
+.work-body p{font-size:13.5px;color:var(--muted)}
+.work-cta{
+  margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-family:var(--font-head);font-size:13.5px;font-weight:700;
+  color:var(--gold-2);padding-top:6px;
+}
+.work-cta svg{width:15px;height:15px;transition:transform .2s}
+.work:hover .work-cta svg{transform:translateX(-4px)}
+.works-empty{text-align:center;color:var(--muted);padding:40px 0}
+
+
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps li{
+  position:relative;padding:26px 22px;border-radius:20px;border:1px solid var(--line);
+  background:var(--card-grad);
+  transition:border-color .25s,transform .25s;
+}
+.steps li:hover{border-color:rgba(var(--gold-rgb),.4);transform:translateY(-4px)}
+.step-n{
+  font-family:var(--font-head);font-size:13px;font-weight:800;color:var(--gold);
+  display:inline-block;padding:3px 10px;border-radius:8px;background:rgba(var(--gold-rgb),.12);
+  border:1px solid rgba(var(--gold-rgb),.3);margin-bottom:14px;
+}
+.steps h3{font-size:19px;margin-bottom:8px}
+.steps p{font-size:14.5px;color:var(--muted)}
+
+
+.faq-wrap{max-width:920px;margin-inline:auto}
+.faq{display:grid;gap:12px}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--card-flat);overflow:hidden;transition:border-color .25s}
+.faq-item.open{border-color:rgba(var(--gold-rgb),.4)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:18px 22px;background:none;border:0;cursor:pointer;text-align:start;
+  font-family:var(--font-head);font-size:16.5px;font-weight:700;color:var(--text-2);
+}
+.faq-ic{position:relative;width:22px;height:22px;flex:none;border-radius:50%;border:1px solid rgba(var(--gold-rgb),.45);background:rgba(var(--gold-rgb),.1)}
+.faq-ic::before,.faq-ic::after{content:"";position:absolute;inset-inline:5px;top:50%;height:1.8px;background:var(--gold);transform:translateY(-50%);transition:.25s}
+.faq-ic::after{transform:translateY(-50%) rotate(90deg)}
+.faq-item.open .faq-ic::after{transform:translateY(-50%) rotate(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 22px 20px;color:var(--muted);font-size:15px}
+
+
+.contact-card{
+  position:relative;border-radius:28px;padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;
+  background:linear-gradient(150deg,rgba(33,24,60,.92),rgba(13,10,26,.94));
+  border:1px solid rgba(var(--gold-rgb),.28);box-shadow:var(--shadow);overflow:hidden;
+}
+.contact-card::after{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;inset-inline-end:-140px;top:-180px;
+  background:radial-gradient(circle,rgba(var(--gold-rgb),.22),transparent 65%);pointer-events:none;
+}
+.contact-copy h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:14px}
+.contact-copy p{color:var(--text-2);margin-bottom:24px;max-width:52ch}
+.contact-btns{display:flex;flex-wrap:wrap;gap:12px}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:start}
+.contact-list li{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:13px 16px;border-radius:14px;background:rgba(9,7,16,.6);border:1px solid var(--line);font-size:14.5px}
+.contact-list .ci{color:var(--muted);font-family:var(--font-head);font-size:13px;flex:none}
+.contact-list a{color:var(--gold-2);font-weight:600}
+.contact-list a:hover{text-decoration:underline}
+
+
+.site-footer{border-top:1px solid var(--line);padding:40px 0 46px;background:rgba(7,5,12,.7)}
+.footer-inner{display:grid;gap:16px}
+.foot-brand{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:700;font-size:15px}
+.foot-note{color:var(--muted);font-size:13.5px;max-width:78ch}
+.foot-links{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--text-2)}
+.foot-links a:hover{color:var(--gold-2)}
+.copy{color:var(--muted);font-size:12.5px}
+
+
+.fab{
+  position:fixed;bottom:22px;inset-inline-start:22px;z-index:70;width:56px;height:56px;border-radius:50%;
+  display:grid;place-items:center;color:#fff;
+  background:linear-gradient(140deg,#25D366,#128C7E);
+  box-shadow:0 14px 34px -12px rgba(37,211,102,.8);
+  transition:transform .2s;
+}
+.fab svg{width:28px;height:28px}
+.fab:hover{transform:scale(1.08)}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-visual{min-height:360px;order:-1}
+  .svc-panel{grid-template-columns:1fr;gap:24px}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .contact-card{grid-template-columns:1fr;padding:32px}
+  .nav{display:none}
+  .nav.open{
+    display:flex;position:fixed;top:118px;inset-inline:14px;flex-direction:column;align-items:stretch;gap:4px;
+    padding:14px;border-radius:18px;background:rgba(15,11,28,.98);border:1px solid var(--line-2);
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.9);z-index:65;
+  }
+  .nav.open a{padding:12px 16px;font-size:15px}
+  .nav-toggle{display:flex}
+  .header-actions{margin-inline-start:auto}
+  .header-actions .btn-ghost{display:none}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  main{padding-top:80px}
+  .section{padding:66px 0}
+  .header-inner{height:66px;gap:10px}
+  .chapters{top:66px;height:42px}
+  .chapters-inner{height:42px;gap:10px}
+  .ch-pct{display:none}
+  .brand-text em{display:none}
+  .hero{padding:34px 0 60px}
+  .hero h1{font-size:clamp(32px,9vw,44px);letter-spacing:-.8px}
+  .lead{font-size:16.5px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-cta .btn{flex:1 1 100%}
+  .works-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search{min-width:100%}
+  .svc-panel{padding:24px 20px}
+  .float-chip.c5{display:none}
+  .ba{height:240px}
+  .ba-tag{font-size:11.5px;padding:6px 11px;top:10px}
+  .fab{width:50px;height:50px;bottom:16px;inset-inline-start:16px}
+  .contact-list li{flex-direction:column;align-items:flex-start;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+
+
+html[data-theme="teal"]{
+  --bg:#06100F; --bg-2:#0A1A18;
+  --gold:#2DD4BF; --gold-2:#A7F3D0; --gold-3:#0D9488; --gold-rgb:45,212,191;
+  --purple:#3B82F6; --purple-2:#60A5FA; --purple-rgb:59,130,246;
+}
+html[data-theme="coral"]{
+  --bg:#100A08; --bg-2:#170D0A;
+  --gold:#FF6B4A; --gold-2:#FFC4B0; --gold-3:#D9482A; --gold-rgb:255,107,74;
+  --purple:#6366F1; --purple-2:#818CF8; --purple-rgb:99,102,241;
+}
+html[data-theme="violet"]{
+  --bg:#0A0714; --bg-2:#0F0A1C;
+  --gold:#A78BFA; --gold-2:#DDD6FE; --gold-3:#7C3AED; --gold-rgb:167,139,250;
+  --purple:#EC4899; --purple-2:#F472B6; --purple-rgb:236,72,153;
+}
+.foot-en{display:block;direction:ltr;font-size:12.5px;letter-spacing:.06em;color:var(--muted);opacity:.75;margin-top:2px}
+
+
+html[data-theme="paper"]{
+  --card-grad:linear-gradient(180deg,#FFFFFF,#FCF8F1);
+  --card-flat:#FFFFFF;
+  --input-bg:#FFFFFF;
+  --cover-bg:#EFE8DB;
+  --bg:#F7F3EC; --bg-2:#FBF8F2;
+  --card:#FFFFFF; --card-solid:#FFFFFF;
+  --line:rgba(14,59,54,.12); --line-2:rgba(14,59,54,.2);
+  --text:#0E3B36; --text-2:#3F524E; --muted:#5B5A55; --muted-2:#6E6D66;
+  --gold:#FF6B4A; --gold-2:#FF9A80; --gold-3:#D9482A; --gold-rgb:255,107,74;
+  --purple:#0E3B36; --purple-2:#17635A; --purple-rgb:14,59,54;
+  --white-rgb:14,59,54;
+  --sun:#F2B705;
+  --header-bg:rgba(247,243,236,.88); --header-bg-2:rgba(247,243,236,.97);
+  --glass:rgba(255,255,255,.94);
+  --alt-bg:linear-gradient(180deg,#F1EADE,#F7F3EC);
+  --shadow:0 16px 40px -26px rgba(14,59,54,.45);
+  --glow-gold:0 0 0 1px rgba(255,107,74,.4), 0 12px 30px -16px rgba(255,107,74,.5);
+  --glow-purple:0 10px 28px -16px rgba(14,59,54,.5);
+}
+html[data-theme="paper"] #bg-canvas{display:none}
+html[data-theme="paper"] body::before{
+  background:radial-gradient(circle at 82% 6%,rgba(255,107,74,.12),transparent 46%),
+             radial-gradient(circle at 8% 92%,rgba(242,183,5,.12),transparent 46%);
+}
+html[data-theme="paper"] .badge .dot{background:var(--sun);box-shadow:0 0 0 4px rgba(242,183,5,.18)}
+html[data-theme="paper"] .ch-fill{background:linear-gradient(90deg,var(--sun),var(--gold))}
+html[data-theme="paper"] .btn-gold{color:#2A0F07}
+html[data-theme="paper"] .svc-price b,html[data-theme="paper"] .pc-price b{color:var(--gold)}
+html[data-theme="paper"] .work-cat{background:rgba(14,59,54,.86);color:#F7F3EC}
+
+
+html[data-theme="dark2"]{
+  --card-grad:linear-gradient(180deg,rgba(14,48,44,.92),rgba(9,32,29,.72));
+  --card-flat:rgba(14,48,44,.6);
+  --input-bg:rgba(6,26,24,.6);
+  --cover-bg:#0A2724;
+  --bg:#07201D; --bg-2:#0A2724;
+  --card:rgba(12,44,40,.72); --card-solid:#0C2C28;
+  --text:#F3EFE6; --text-2:#C6D4CE; --muted:#9CB0A9; --muted-2:#8AA098;
+  --gold:#FF6B4A; --gold-2:#FFB199; --gold-3:#D9482A; --gold-rgb:255,107,74;
+  --purple:#2FA192; --purple-2:#4CC2B2; --purple-rgb:47,161,146;
+  --white-rgb:255,255,255;
+  --sun:#F2B705;
+  --header-bg:rgba(7,32,29,.82); --header-bg-2:rgba(7,32,29,.95);
+  --glass:rgba(9,36,33,.9);
+  --alt-bg:linear-gradient(180deg,rgba(10,39,36,.9),rgba(7,32,29,.25));
+  --glow-gold:0 0 0 1px rgba(255,107,74,.35), 0 12px 34px -16px rgba(255,107,74,.5);
+  --glow-purple:0 10px 32px -16px rgba(47,161,146,.55);
+}
+html[data-theme="dark2"] .badge .dot{background:var(--sun);box-shadow:0 0 0 4px rgba(242,183,5,.16)}
+html[data-theme="dark2"] .ch-fill{background:linear-gradient(90deg,var(--sun),var(--gold))}
+
+
+
+html[data-theme="royal"]{
+  --card-grad:linear-gradient(180deg,#FFFFFF,#F6F8FF);
+  --card-flat:#FFFFFF; --input-bg:#FFFFFF; --cover-bg:#EEF2FC;
+  --bg:#FBFBFE; --bg-2:#F3F6FD;
+  --card:#FFFFFF; --card-solid:#FFFFFF;
+  --line:rgba(16,26,58,.12); --line-2:rgba(16,26,58,.22);
+  --text:#101A3A; --text-2:#3A4667; --muted:#5B6070; --muted-2:#6E7383;
+  --gold:#1D4ED8; --gold-2:#6E8CF7; --gold-3:#143A9E; --gold-rgb:29,78,216;
+  --purple:#101A3A; --purple-2:#2A3B6B; --purple-rgb:16,26,58;
+  --white-rgb:16,26,58; --sun:#D6F24A;
+  --header-bg:rgba(251,251,254,.9); --header-bg-2:rgba(251,251,254,.98);
+  --glass:rgba(255,255,255,.95);
+  --alt-bg:linear-gradient(180deg,#F1F5FF,#FBFBFE);
+  --shadow:0 16px 40px -26px rgba(16,26,58,.4);
+  --glow-gold:0 0 0 1px rgba(29,78,216,.35), 0 12px 30px -16px rgba(29,78,216,.5);
+  --glow-purple:0 10px 28px -16px rgba(16,26,58,.45);
+}
+
+
+html[data-theme="navy"]{
+  --card-grad:linear-gradient(180deg,rgba(18,44,68,.94),rgba(11,27,43,.8));
+  --card-flat:rgba(18,44,68,.6); --input-bg:rgba(8,20,32,.6); --cover-bg:#102A3F;
+  --bg:#0B1B2B; --bg-2:#102A3F;
+  --card:rgba(18,44,68,.72); --card-solid:#102A3F;
+  --line:rgba(255,255,255,.1); --line-2:rgba(255,255,255,.18);
+  --text:#EAF2F8; --text-2:#BFD3E0; --muted:#93AAB9; --muted-2:#8299A8;
+  --gold:#2DD4BF; --gold-2:#8DF2E4; --gold-3:#0E9488; --gold-rgb:45,212,191;
+  --purple:#0F766E; --purple-2:#14B8A6; --purple-rgb:15,118,110;
+  --white-rgb:255,255,255; --sun:#FFFFFF;
+  --header-bg:rgba(11,27,43,.84); --header-bg-2:rgba(11,27,43,.96);
+  --glass:rgba(12,32,50,.92);
+  --alt-bg:linear-gradient(180deg,rgba(16,42,63,.9),rgba(11,27,43,.3));
+  --glow-gold:0 0 0 1px rgba(45,212,191,.35), 0 12px 34px -16px rgba(45,212,191,.5);
+  --glow-purple:0 10px 32px -16px rgba(20,184,166,.5);
+}
+
+
+html[data-theme="sand"]{
+  --card-grad:linear-gradient(180deg,#FFFDF8,#FBF3E6);
+  --card-flat:#FFFDF8; --input-bg:#FFFDF8; --cover-bg:#EDDFC9;
+  --bg:#F4E9DA; --bg-2:#FAF3E8;
+  --card:#FFFDF8; --card-solid:#FFFDF8;
+  --line:rgba(74,46,30,.14); --line-2:rgba(74,46,30,.24);
+  --text:#4A2E1E; --text-2:#6B4630; --muted:#7A6152; --muted-2:#8A7364;
+  --gold:#C05621; --gold-2:#E8935F; --gold-3:#9A3B12; --gold-rgb:192,86,33;
+  --purple:#4A2E1E; --purple-2:#6B4630; --purple-rgb:74,46,30;
+  --white-rgb:74,46,30; --sun:#E8B04B;
+  --header-bg:rgba(244,233,218,.9); --header-bg-2:rgba(244,233,218,.98);
+  --glass:rgba(255,253,248,.95);
+  --alt-bg:linear-gradient(180deg,#EFE2CE,#F4E9DA);
+  --shadow:0 16px 40px -26px rgba(74,46,30,.45);
+  --glow-gold:0 0 0 1px rgba(192,86,33,.35), 0 12px 30px -16px rgba(192,86,33,.5);
+  --glow-purple:0 10px 28px -16px rgba(74,46,30,.5);
+}
+
+
+html[data-theme="minimal"]{
+  --card-grad:linear-gradient(180deg,#FFFFFF,#FAFAFA);
+  --card-flat:#FFFFFF; --input-bg:#FFFFFF; --cover-bg:#F2F2F2;
+  --bg:#FFFFFF; --bg-2:#FAFAFA;
+  --card:#FFFFFF; --card-solid:#FFFFFF;
+  --line:rgba(17,17,17,.12); --line-2:rgba(17,17,17,.22);
+  --text:#111111; --text-2:#3D3D3D; --muted:#6B6B6B; --muted-2:#7A7A7A;
+  --gold:#B4442E; --gold-2:#D4644A; --gold-3:#8C3322; --gold-rgb:180,68,46;
+  --purple:#111111; --purple-2:#333333; --purple-rgb:17,17,17;
+  --white-rgb:17,17,17; --sun:#111111;
+  --header-bg:rgba(255,255,255,.92); --header-bg-2:rgba(255,255,255,.99);
+  --glass:rgba(255,255,255,.96);
+  --alt-bg:linear-gradient(180deg,#F7F7F7,#FFFFFF);
+  --shadow:0 14px 34px -24px rgba(0,0,0,.4);
+  --glow-gold:0 0 0 1px rgba(180,68,46,.35), 0 10px 26px -16px rgba(180,68,46,.45);
+  --glow-purple:0 10px 26px -16px rgba(17,17,17,.45);
+}
+
+
+html[data-theme="paper"] #bg-canvas, html[data-theme="royal"] #bg-canvas, html[data-theme="sand"] #bg-canvas, html[data-theme="minimal"] #bg-canvas{display:none}
+html[data-theme="paper"] body::before, html[data-theme="royal"] body::before, html[data-theme="sand"] body::before, html[data-theme="minimal"] body::before{
+  background:radial-gradient(circle at 84% 4%,rgba(var(--gold-rgb),.10),transparent 46%),
+             radial-gradient(circle at 6% 94%,rgba(var(--gold-rgb),.07),transparent 46%);
+}
+html[data-theme="paper"] .float-chip, html[data-theme="royal"] .float-chip, html[data-theme="sand"] .float-chip, html[data-theme="minimal"] .float-chip{
+  background:#FFFFFF;border-color:rgba(var(--white-rgb),.16);color:var(--text);
+  box-shadow:0 12px 26px -20px rgba(0,0,0,.5);
+}
+html[data-theme="paper"] .btn-gold, html[data-theme="royal"] .btn-gold, html[data-theme="sand"] .btn-gold, html[data-theme="minimal"] .btn-gold{color:#FFFFFF}
+html[data-theme="paper"] .work-cat, html[data-theme="royal"] .work-cat, html[data-theme="sand"] .work-cat, html[data-theme="minimal"] .work-cat{background:rgba(var(--white-rgb),.9);color:#FFFFFF}
+html[data-theme="paper"] .ch-fill, html[data-theme="royal"] .ch-fill, html[data-theme="sand"] .ch-fill, html[data-theme="minimal"] .ch-fill{background:linear-gradient(90deg,var(--sun),var(--gold))}
+html[data-theme="paper"] .badge .dot, html[data-theme="royal"] .badge .dot, html[data-theme="sand"] .badge .dot, html[data-theme="minimal"] .badge .dot{background:var(--sun);box-shadow:0 0 0 4px rgba(var(--gold-rgb),.16)}
+
+html[data-theme="paper"] .hex-main polygon, html[data-theme="royal"] .hex-main polygon, html[data-theme="sand"] .hex-main polygon, html[data-theme="minimal"] .hex-main polygon{filter:none}
+html[data-theme="paper"] .hex-stage, html[data-theme="royal"] .hex-stage, html[data-theme="sand"] .hex-stage, html[data-theme="minimal"] .hex-stage{filter:drop-shadow(0 24px 48px rgba(var(--white-rgb),.18))}
+
+html[data-theme="paper"] .hex-main polygon:first-of-type, html[data-theme="royal"] .hex-main polygon:first-of-type, html[data-theme="sand"] .hex-main polygon:first-of-type, html[data-theme="minimal"] .hex-main polygon:first-of-type{fill:rgba(var(--gold-rgb),.10)}
+
+
+.v2-wrap{width:min(1240px,92vw);margin-inline:auto}
+.v2-sec{padding:clamp(56px,7vw,110px) 0}
+.v2-eyebrow{font-family:var(--font-head);font-size:12.5px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.v2-h2{font-family:var(--font-head);font-size:clamp(30px,4.4vw,54px);line-height:1.05;margin:10px 0 0;letter-spacing:-1px}
+.v2-lead{color:var(--muted);font-size:18px;max-width:56ch;margin-top:14px}
+
+
+.v2-head{position:sticky;top:0;z-index:60;background:var(--header-bg);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.v2-head-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.v2-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.v2-brand svg{width:40px;height:40px}
+.v2-brand b{font-family:var(--font-head);font-size:17px;display:block;line-height:1.1}
+.v2-brand i{font-style:normal;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.v2-nav{display:flex;gap:26px;font-size:14.5px}
+.v2-nav a{color:var(--text-2);text-decoration:none}
+.v2-nav a:hover{color:var(--gold)}
+.v2-head-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:99px;background:var(--gold);color:#fff;text-decoration:none;font-family:var(--font-head);font-size:14px;font-weight:700}
+
+
+.v2-hero{padding:clamp(36px,5vw,70px) 0 clamp(40px,6vw,90px)}
+.v2-hero-grid{display:grid;grid-template-columns:1fr minmax(280px,34%);gap:clamp(28px,4vw,64px);align-items:start}
+.v2-hero h1{font-family:var(--font-head);font-size:clamp(40px,6.4vw,88px);line-height:1.12;letter-spacing:-2px;margin:14px 0 0;padding-top:6px}
+.v2-hero h1 span{color:var(--gold)}
+.v2-hero .v2-lead{font-size:clamp(16px,1.5vw,19px);margin-top:22px}
+.v2-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.v2-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:99px;text-decoration:none;font-family:var(--font-head);font-size:15px;font-weight:700;border:1px solid transparent}
+.v2-btn-solid{background:var(--gold);color:#fff}
+.v2-btn-ghost{border-color:var(--line-2);color:var(--text)}
+.v2-btn-dark{background:var(--purple);color:#fff}
+.v2-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line-2)}
+.v2-meta div{font-size:13px;color:var(--muted)}
+.v2-meta b{display:block;font-family:var(--font-head);font-size:17px;color:var(--text);margin-bottom:2px}
+
+
+.v2-sticky{position:sticky;top:96px;height:min(66vh,540px);border-radius:24px;overflow:hidden;border:1px solid var(--line-2);background:var(--card-solid)}
+.v2-film{display:flex;flex-direction:column;gap:12px;padding:12px;will-change:transform}
+.v2-film img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.v2-sticky-tag{position:absolute;inset-inline-start:16px;bottom:16px;z-index:2;font-family:var(--font-head);font-size:12px;letter-spacing:.1em;background:var(--glass);border:1px solid var(--line-2);color:var(--text);padding:7px 13px;border-radius:99px;backdrop-filter:blur(6px)}
+
+
+.v2-svc{border-top:1px solid var(--line-2)}
+.v2-svc-item{border-bottom:1px solid var(--line-2)}
+.v2-svc-head{display:flex;align-items:center;gap:clamp(14px,2vw,28px);width:100%;padding:clamp(18px,2.4vw,28px) 0;background:none;border:0;cursor:pointer;color:inherit;text-align:right}
+.v2-svc-num{font-family:var(--font-head);font-size:13px;font-weight:800;color:var(--gold);min-width:38px;letter-spacing:.08em}
+.v2-svc-name{flex:1;font-family:var(--font-head);font-size:clamp(20px,2.6vw,32px);font-weight:800;letter-spacing:-.5px}
+.v2-svc-price{font-family:var(--font-head);font-size:15px;color:var(--muted);white-space:nowrap}
+.v2-svc-price b{color:var(--gold);font-size:19px}
+.v2-svc-sign{width:26px;height:26px;position:relative;flex:0 0 auto}
+.v2-svc-sign::before,.v2-svc-sign::after{content:"";position:absolute;inset-inline-start:50%;top:50%;background:var(--text);transform:translate(-50%,-50%);transition:transform .3s}
+.v2-svc-sign::before{width:15px;height:1.6px}
+.v2-svc-sign::after{width:1.6px;height:15px}
+.v2-svc-item.open .v2-svc-sign::after{transform:translate(-50%,-50%) rotate(90deg)}
+.v2-svc-body{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1)}
+.v2-svc-in{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(20px,3vw,44px);padding:0 0 clamp(22px,3vw,34px)}
+.v2-svc-in p{color:var(--muted);margin:0 0 14px}
+.v2-svc-in ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.v2-svc-in li{position:relative;padding-inline-start:20px;color:var(--text-2);font-size:15px}
+.v2-svc-in li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.85}
+.v2-svc-side{border-inline-start:1px solid var(--line-2);padding-inline-start:clamp(16px,2vw,28px)}
+.v2-svc-side h4{font-family:var(--font-head);font-size:13px;color:var(--muted);margin:0 0 10px;font-weight:600}
+.v2-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.v2-chips span{font-size:12.5px;padding:6px 12px;border-radius:99px;border:1px solid var(--line-2);color:var(--text-2)}
+
+
+.v2-strip-wrap{position:relative}
+.v2-strip{scroll-padding-inline:max(4vw,calc((100vw - 1240px)/2));display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px max(4vw,calc((100vw - 1240px)/2)) 18px;scrollbar-width:none;cursor:grab}
+.v2-strip.dragging{cursor:grabbing;scroll-behavior:auto}
+.v2-strip::-webkit-scrollbar{display:none}
+.v2-card{flex:0 0 min(78vw,470px);scroll-snap-align:start}
+.v2-card-img{position:relative;border-radius:22px;overflow:hidden;background:var(--cover-bg);border:1px solid var(--line)}
+.v2-card-img img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .6s}
+.v2-card:hover .v2-card-img img{transform:scale(1.03)}
+.v2-card-cat{position:absolute;top:12px;inset-inline-start:12px;font-family:var(--font-head);font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:99px;background:rgba(var(--white-rgb),.9);color:var(--bg)}
+.v2-card h3{font-family:var(--font-head);font-size:18px;margin:14px 0 4px}
+.v2-card p{color:var(--muted);font-size:14px;margin:0}
+.v2-arrows{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.v2-arrow{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:var(--card-solid);color:var(--text);cursor:pointer;font-size:18px;display:grid;place-items:center}
+.v2-arrow:hover{border-color:var(--gold);color:var(--gold)}
+
+
+.v2-ba{position:relative;height:clamp(320px,58vw,620px);overflow:hidden;--pos:50%}
+.v2-ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v2-ba .after{clip-path:inset(0 0 0 var(--pos))}
+.v2-ba-handle{position:absolute;top:0;bottom:0;inset-inline-start:var(--pos);width:2px;background:var(--gold);cursor:ew-resize}
+.v2-ba-handle span{position:absolute;top:50%;inset-inline-start:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:16px;box-shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+.v2-ba-tag{position:absolute;bottom:18px;font-family:var(--font-head);font-size:12.5px;padding:7px 14px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(6px)}
+.v2-ba-tag.b{inset-inline-start:18px}
+.v2-ba-tag.a{inset-inline-end:18px}
+
+
+.v2-tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line-2)}
+.v2-tl li{position:relative;padding:26px 22px 0 0;list-style:none}
+.v2-tl li::before{content:"";position:absolute;top:-5px;inset-inline-start:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.v2-tl b{display:block;font-family:var(--font-head);font-size:15px;margin-bottom:6px}
+.v2-tl span{color:var(--muted);font-size:14px}
+.v2-tl em{display:block;font-style:normal;font-family:var(--font-head);font-size:12px;color:var(--gold);letter-spacing:.12em;margin-bottom:8px}
+
+
+.v2-contact{background:var(--alt-bg);border-block:1px solid var(--line)}
+.v2-contact-in{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between}
+.v2-foot{padding:36px 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}
+.v2-foot a{color:var(--text-2);text-decoration:none}
+
+@media (max-width:900px){
+  .v2-hero-grid{grid-template-columns:1fr}
+  .v2-sticky{position:relative;top:0;height:300px;margin-top:26px}
+  .v2-nav{display:none}
+  .v2-svc-in{grid-template-columns:1fr}
+  .v2-svc-side{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line-2);padding-top:16px}
+  .v2-tl{grid-template-columns:1fr 1fr;row-gap:26px}
+  .v2-svc-price{font-size:13px}
+}
+
+
+.v2-faq{margin-top:30px;border-top:1px solid var(--line)}
+.v2-faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.v2-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-family:var(--font-head);font-weight:700;font-size:clamp(16px,1.5vw,20px);color:var(--text)}
+.v2-faq summary::-webkit-details-marker{display:none}
+.v2-faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--gold);font-weight:400;flex:none}
+.v2-faq details[open] summary::after{content:"\2013"}
+.v2-faq p{margin:12px 0 0;color:var(--muted);max-width:74ch;line-height:1.9;font-size:15.5px}
+
+@media (max-width:600px){
+  .v2-svc-head{gap:10px}
+  .v2-svc-name{font-size:19px;line-height:1.3;min-width:0}
+  .v2-svc-price{flex:0 0 auto;font-size:12.5px;white-space:normal;max-width:36%;line-height:1.45;text-align:start}
+  .v2-svc-price b{font-size:15px}
+  .v2-svc-num{min-width:24px;font-size:12px}
+  .v2-svc-sign{width:20px;height:20px}
+  .v2-svc-sign::before{width:12px}
+  .v2-svc-sign::after{height:12px}
+}
+
+@media (max-width:600px){
+  .v2-tl{grid-template-columns:1fr;border-top:0;margin-top:26px;border-inline-start:1px solid var(--line-2);margin-inline-start:6px}
+  .v2-tl li{padding:0 0 24px;padding-inline-start:20px}
+  .v2-tl li:last-child{padding-bottom:0}
+  .v2-tl li::before{top:6px;inset-inline-start:-5px}
+}
+
+
+.sp-nav a.on{color:var(--gold);font-weight:700}
+.sp-burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.sp-burger span{display:block;width:22px;height:2px;background:var(--text);margin:4px 0;border-radius:2px}
+.sp-sec{padding:clamp(48px,6vw,96px) 0}
+.sp-sec-alt{background:rgba(255,255,255,.02);border-block:1px solid var(--line-2)}
+.sp-h1{font-family:var(--font-head);font-size:clamp(34px,5.6vw,72px);line-height:1.14;letter-spacing:-1.5px;margin:14px 0 0}
+.sp-acc{color:var(--gold)}
+.sp-h2{font-family:var(--font-head);font-size:clamp(26px,3.6vw,44px);line-height:1.1;letter-spacing:-.8px;margin:10px 0 0}
+.sp-h3{font-family:var(--font-head);font-size:clamp(19px,2.2vw,25px);margin:34px 0 12px}
+.sp-hero{padding:clamp(30px,4vw,60px) 0 clamp(10px,2vw,20px)}
+.sp-hero-lead{margin-top:16px;max-width:62ch}
+.sp-crumbs{font-size:12.5px;color:var(--muted);margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap}
+.sp-crumbs a{color:var(--muted);text-decoration:none}
+.sp-crumbs a:hover{color:var(--gold)}
+
+
+.sp-hero-home{padding:clamp(30px,4vw,64px) 0 clamp(20px,4vw,50px)}
+.sp-hero-grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.sp-hero-media{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line-2);aspect-ratio:4/5;background:var(--card-solid)}
+.sp-hero-media video{width:100%;height:100%;object-fit:cover;display:block}
+.sp-media-tag{position:absolute;inset-inline-start:14px;bottom:14px;font-family:var(--font-head);font-size:12px;background:var(--glass);border:1px solid var(--line-2);color:var(--text);padding:6px 12px;border-radius:99px;backdrop-filter:blur(6px)}
+
+
+.sp-svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:32px}
+.sp-svc-card{display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:18px;border:1px solid var(--line-2);background:var(--card);text-decoration:none;color:var(--text);transition:.25s}
+.sp-svc-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.sp-svc-ico{font-size:22px;color:var(--gold)}
+.sp-svc-card h3{font-family:var(--font-head);font-size:19px;margin:2px 0 0}
+.sp-svc-card p{color:var(--muted);font-size:14px;margin:0;line-height:1.65}
+.sp-svc-price{margin-top:auto;padding-top:10px;font-size:13px;color:var(--muted);border-top:1px solid var(--line-2)}
+.sp-svc-price b{color:var(--gold);font-size:17px;font-family:var(--font-head)}
+
+
+.sp-table{border-top:1px solid var(--line-2);margin-top:10px}
+.sp-row{display:grid;grid-template-columns:44px 1.1fr 1.7fr .9fr;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line-2);text-decoration:none;color:var(--text);transition:.2s}
+.sp-row:hover{background:rgba(255,255,255,.03)}
+.sp-row-ico{font-size:20px;color:var(--gold)}
+.sp-row-name{font-family:var(--font-head);font-size:19px;font-weight:700}
+.sp-row-d{color:var(--muted);font-size:14px}
+.sp-row-p{text-align:left;font-size:13px;color:var(--muted)}
+.sp-row-p b{color:var(--gold);font-family:var(--font-head);font-size:18px}
+.sp-row-p i{font-style:normal;font-size:11.5px}
+
+
+.sp-svc-body{display:grid;grid-template-columns:1.6fr .9fr;gap:clamp(24px,4vw,56px);align-items:start}
+.sp-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.sp-list li{position:relative;padding-inline-start:22px;color:var(--text-2);font-size:15.5px}
+.sp-list li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.sp-price-card{position:sticky;top:96px;border:1px solid var(--line-2);border-radius:20px;padding:24px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.sp-price-card>span{font-size:12.5px;color:var(--muted)}
+.sp-price-card>b{font-family:var(--font-head);font-size:44px;color:var(--gold);line-height:1}
+.sp-price-card>i{font-style:normal;font-size:13px;color:var(--muted);margin-bottom:12px}
+.sp-price-card p{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.6}
+.sp-side-imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.sp-side-imgs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line-2)}
+.sp-side-others{margin-top:20px;display:grid;gap:8px;font-size:14px}
+.sp-side-others b{font-size:12.5px;color:var(--muted);font-family:var(--font-head)}
+.sp-side-others a{color:var(--text-2);text-decoration:none;display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line-2)}
+.sp-side-others a:hover{color:var(--gold)}
+.sp-side-others span{color:var(--muted);font-size:12.5px}
+
+
+.sp-filters{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.sp-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sp-chip{font-family:var(--font-head);font-size:13px;padding:8px 14px;border-radius:99px;border:1px solid var(--line-2);background:none;color:var(--text-2);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.sp-chip i{font-style:normal;font-size:11px;color:var(--muted)}
+.sp-chip.on{background:var(--gold);color:#fff;border-color:var(--gold)}
+.sp-chip.on i{color:rgba(255,255,255,.8)}
+.sp-search{font-family:var(--font-body);font-size:14px;padding:11px 16px;border-radius:99px;border:1px solid var(--line-2);background:var(--card);color:var(--text);min-width:min(320px,100%)}
+.sp-search:focus{outline:2px solid var(--gold);outline-offset:1px}
+.sp-count{font-size:13px;color:var(--muted);margin:0 0 18px}
+.sp-empty{color:var(--muted);padding:30px 0}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.sp-grid-2{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.sp-work{border:1px solid var(--line-2);border-radius:16px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.sp-work-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--card-solid)}
+.sp-work-img img,.sp-work-img video{width:100%;height:100%;object-fit:cover;display:block}
+.sp-badge{position:absolute;top:10px;inset-inline-start:10px;font-size:11px;font-family:var(--font-head);background:var(--gold);color:#fff;padding:4px 9px;border-radius:99px}
+.sp-work h3{font-family:var(--font-head);font-size:16px;margin:12px 12px 4px}
+.sp-work p{font-size:13px;color:var(--muted);margin:0 12px 12px;line-height:1.6}
+.sp-work-cat{font-size:11.5px;color:var(--gold);margin:0 12px 12px;letter-spacing:.04em}
+
+
+.sp-vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:30px}
+.sp-vcard{margin:0;border:1px solid var(--line-2);border-radius:16px;overflow:hidden;background:var(--card)}
+.sp-vcard video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000}
+.sp-vcard figcaption{padding:12px 14px;display:grid;gap:4px}
+.sp-vcard b{font-family:var(--font-head);font-size:15px}
+.sp-vcard span{font-size:12.5px;color:var(--muted);line-height:1.6}
+.sp-holo-teaser{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}
+.sp-holo-teaser video{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:1px solid var(--line-2);background:#000}
+.sp-uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.sp-uses article{border:1px solid var(--line-2);border-radius:16px;padding:20px;background:var(--card)}
+.sp-uses span{font-size:22px;color:var(--gold)}
+.sp-uses h3{font-family:var(--font-head);font-size:17px;margin:8px 0 6px}
+.sp-uses p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.7}
+.sp-price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:26px}
+.sp-price-grid div{border:1px solid var(--line-2);border-radius:14px;padding:18px;background:var(--card)}
+.sp-price-grid b{display:block;font-family:var(--font-head);font-size:20px;color:var(--gold)}
+.sp-price-grid span{font-size:13px;color:var(--muted)}
+.sp-note{font-size:13px;color:var(--muted);margin-top:18px;max-width:60ch}
+
+
+.sp-about{display:grid;grid-template-columns:1.4fr .8fr;gap:clamp(24px,4vw,52px);align-items:start}
+.sp-about p{color:var(--text-2);font-size:15.5px;line-height:1.85;margin:0 0 12px}
+.sp-about-side{display:grid;gap:12px}
+.sp-about-side img{width:100%;border-radius:16px;border:1px solid var(--line-2);display:block}
+.sp-quote{border-inline-start:3px solid var(--gold);padding:6px 0 6px 16px;font-family:var(--font-head);font-size:16px;color:var(--text-2);line-height:1.7}
+.sp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:18px}
+.sp-stats div{border:1px solid var(--line-2);border-radius:14px;padding:16px;text-align:center;background:var(--card)}
+.sp-stats b{display:block;font-family:var(--font-head);font-size:26px;color:var(--gold)}
+.sp-stats span{font-size:12px;color:var(--muted)}
+
+
+.sp-contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);align-items:start}
+.sp-contact-list{display:grid;gap:10px;margin-top:14px}
+.sp-contact-list a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border:1px solid var(--line-2);border-radius:14px;text-decoration:none;color:var(--text);background:var(--card);font-size:15px}
+.sp-contact-list a:hover{border-color:var(--gold)}
+.sp-contact-list span{color:var(--muted);font-size:13.5px}
+.sp-contact-card{border:1px solid var(--line-2);border-radius:20px;padding:26px;background:var(--card);display:grid;gap:10px}
+.sp-contact-card h3{font-family:var(--font-head);font-size:22px;margin:0}
+.sp-contact-card p{color:var(--muted);font-size:14px;margin:0}
+.sp-contact-media{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.sp-contact-media img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--line-2)}
+
+
+.sp-cta{padding:clamp(40px,5vw,80px) 0;background:linear-gradient(135deg,rgba(45,212,191,.10),transparent 60%);border-block:1px solid var(--line-2)}
+.sp-cta-in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.sp-foot{border-top:1px solid var(--line-2);padding:clamp(34px,4vw,56px) 0 22px;margin-top:20px}
+.sp-foot-in{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(18px,3vw,40px)}
+.sp-foot-brand{font-family:var(--font-head);font-size:17px;display:block;margin-bottom:8px}
+.sp-foot-p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:0;max-width:38ch}
+.sp-foot-col{display:grid;gap:8px;font-size:14px;align-content:start}
+.sp-foot-col b{font-family:var(--font-head);font-size:12.5px;color:var(--muted);margin-bottom:2px}
+.sp-foot-col a{color:var(--text-2);text-decoration:none}
+.sp-foot-col a:hover{color:var(--gold)}
+.sp-foot-bot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:28px;padding-top:16px;border-top:1px solid var(--line-2);font-size:12.5px;color:var(--muted)}
+
+@media(max-width:960px){
+  .sp-hero-grid2,.sp-svc-body,.sp-about,.sp-contact-grid{grid-template-columns:1fr}
+  .sp-hero-media{aspect-ratio:16/10;max-height:340px}
+  .sp-price-card{position:static}
+  .sp-foot-in{grid-template-columns:1fr 1fr}
+  .sp-row{grid-template-columns:32px 1fr;gap:8px 12px}
+  .sp-row-d{grid-column:1/-1}
+  .sp-row-p{grid-column:1/-1;text-align:right}
+}
+@media(max-width:600px){
+  .sp-nav{position:fixed;inset:64px 0 auto;background:var(--bg);border-bottom:1px solid var(--line-2);flex-direction:column;gap:0;padding:8px 6vw 18px;transform:translateY(-130%);transition:.3s;z-index:70;visibility:hidden;pointer-events:none}
+  .sp-nav.open{transform:translateY(0);visibility:visible;pointer-events:auto}
+  .sp-nav a{padding:12px 0;border-bottom:1px solid var(--line-2);font-size:16px}
+  .sp-burger{display:block}
+  .sp-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .sp-work h3{font-size:14px;margin:10px 10px 3px}
+  .sp-work p{font-size:11.5px;margin:0 10px 10px}
+  .sp-work-cat{font-size:10.5px;margin:0 10px 10px}
+  .sp-foot-in{grid-template-columns:1fr}
+  .sp-vgrid{grid-template-columns:1fr}
+  .sp-filters{flex-direction:column;align-items:stretch}
+  .sp-search{width:100%}
+}
+
+
+.sp-works-ed{padding:clamp(24px,3vw,44px) 0}
+.sp-fb{margin:0 0 clamp(10px,1.6vw,20px);}
+.sp-fb a{position:relative;display:block;overflow:hidden;text-decoration:none}
+.sp-fb img{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.sp-fb:hover img{transform:scale(1.03)}
+.sp-fb figcaption{position:absolute;inset-inline:0;bottom:0;padding:clamp(14px,2.4vw,30px) clamp(16px,4vw,54px);display:flex;align-items:baseline;gap:14px;color:#fff;background:linear-gradient(transparent,rgba(3,9,15,.85))}
+.sp-fb em{font-style:normal;font-family:var(--font-head);font-size:12px;letter-spacing:.14em;color:var(--gold)}
+.sp-fb b{font-family:var(--font-head);font-size:clamp(15px,2.2vw,26px);font-weight:800;letter-spacing:-.4px}
+.sp-ed2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.4vw,18px);margin-bottom:clamp(10px,1.6vw,20px);padding-inline:clamp(0px,1.4vw,18px)}
+.sp-ed2 .sp-fb{margin:0}
+.sp-ed-mid{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;padding:clamp(22px,3vw,40px) 0 clamp(14px,2vw,24px)}
+
+.sp-rev{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.sp-rev.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.sp-rev{opacity:1;transform:none;transition:none}}
+
+.sp-holobanner{padding:0}
+.sp-holo-in{border-radius:0;border:0;min-height:clamp(280px,46vw,560px);width:100%}
+.sp-allbtn2{display:none;margin-top:6px;width:100%;justify-content:center}
+@media(max-width:600px){
+  .sp-fb img{max-height:none;aspect-ratio:4/3}
+  .sp-ed2{grid-template-columns:1fr;padding-inline:0}
+  .sp-allbtn2{display:inline-flex}
+  .sp-holo-in{min-height:340px}
+}
+
+
+.sp-works-ed{padding:clamp(20px,3vw,40px) 0}
+.sp-fb{margin:0 0 clamp(8px,1.4vw,16px)}
+.sp-fb a{position:relative;display:block;overflow:hidden;text-decoration:none}
+.sp-fb img{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.sp-fb:hover img{transform:scale(1.03)}
+.sp-fb figcaption{position:absolute;inset-inline:0;bottom:0;padding:clamp(14px,2.4vw,30px) clamp(16px,4vw,54px);display:flex;align-items:baseline;gap:14px;color:#fff;background:linear-gradient(transparent,rgba(3,9,15,.85))}
+.sp-fb em{font-style:normal;font-family:var(--font-head);font-size:12px;letter-spacing:.14em;color:var(--gold)}
+.sp-fb b{font-family:var(--font-head);font-size:clamp(15px,2.2vw,26px);font-weight:800;letter-spacing:-.4px}
+.sp-ed2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.4vw,16px);margin-bottom:clamp(8px,1.4vw,16px)}
+.sp-ed2 .sp-fb{margin:0}
+.sp-ed-mid{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;padding:clamp(18px,2.6vw,34px) 0 clamp(12px,1.8vw,20px)}
+.js-rev .sp-rev{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js-rev .sp-rev.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.sp-rev{opacity:1;transform:none;transition:none}}
+.sp-holobanner{padding:0}
+.sp-holo-in{border-radius:0;border:0;min-height:clamp(300px,48vw,560px);width:100%}
+.sp-allbtn2{display:none;margin-top:8px;width:100%;justify-content:center}
+@media(max-width:600px){
+  .sp-fb img{max-height:none;aspect-ratio:4/3}
+  .sp-ed2{grid-template-columns:1fr}
+  .sp-allbtn2{display:inline-flex}
+  .sp-holo-in{min-height:360px}
+}
+
+
+.sp-holohero{position:relative;min-height:clamp(380px,62vh,660px);display:flex;align-items:flex-end;overflow:hidden}
+.sp-holohero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sp-holohero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(3,9,15,.95) 8%,rgba(3,9,15,.35) 60%,rgba(3,9,15,.15))}
+.sp-holohero-in{position:relative;z-index:2;padding-bottom:clamp(28px,5vw,60px);padding-top:clamp(60px,10vw,120px)}
+.sp-holohero .sp-h1{color:#fff}
+.sp-holohero .sp-one{color:rgba(255,255,255,.8)}
+.sp-vbigs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,22px);margin-top:26px}
+.sp-vbig{margin:0;position:relative;border:1px solid var(--line-2);border-radius:18px;overflow:hidden;background:var(--card)}
+.sp-vbig video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.sp-vbig figcaption{padding:12px 16px;display:grid;gap:3px}
+.sp-vbig b{font-family:var(--font-head);font-size:16px}
+.sp-vbig span{font-size:12.5px;color:var(--muted)}
+.sp-vplay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:0;background:rgba(45,212,191,.92);color:#04202a;font-size:20px;cursor:pointer;z-index:2;display:grid;place-items:center;padding-inline-start:4px}
+.sp-vbig.playing .sp-vplay{display:none}
+.sp-pricebig{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.sp-pricebig>div{border:1px solid var(--line-2);border-radius:18px;padding:22px;background:var(--card);display:grid;gap:6px;justify-items:start}
+.sp-pricebig>div.hi{border-color:var(--gold);box-shadow:0 0 0 1px rgba(45,212,191,.25) inset}
+.sp-pricebig span{font-size:12.5px;color:var(--muted);font-family:var(--font-head)}
+.sp-pricebig b{font-family:var(--font-head);font-size:clamp(30px,4vw,44px);color:var(--gold);line-height:1}
+.sp-pricebig i{font-style:normal;font-size:12px;color:var(--muted)}
+.sp-pricebig p{font-size:13px;color:var(--muted);margin:6px 0 10px}
+.sp-mini{font-size:12.5px;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(45,212,191,.4);padding-bottom:1px}
+@media(max-width:760px){
+  .sp-vbigs,.sp-pricebig{grid-template-columns:1fr}
+  .sp-holohero{min-height:420px}
+}
+
+
+html,body{overflow-x:hidden}
+body{font-size:16px;line-height:1.75}
+img,video{max-width:100%}
+.v2-wrap{width:min(1180px,92vw)}
+.v2-sec,.sp-sec{padding:72px 0}
+.sp-hero,.sp-hero-home{padding:34px 0 18px}
+.sp-h1{font-size:clamp(26px,3.3vw,54px);line-height:1.18;letter-spacing:-.8px}
+.v2-h2,.sp-h2{font-size:clamp(21px,2.5vw,36px);letter-spacing:-.5px;line-height:1.2}
+.sp-h3{font-size:clamp(17px,1.7vw,22px);margin:26px 0 10px}
+.v2-lead,.sp-hero-lead,.sp-one{font-size:15.5px;line-height:1.75;max-width:58ch}
+.v2-eyebrow{font-size:11.5px}
+.v2-btn{padding:12px 20px;font-size:14px}
+.v2-head-in{padding:10px 0}
+.v2-brand svg{width:34px;height:34px}
+.v2-brand b{font-size:15.5px}
+.v2-brand i{font-size:10.5px}
+.v2-nav{font-size:13.5px;gap:20px}
+.v2-head-cta{padding:9px 16px;font-size:13px}
+
+.sp-fb img{max-height:480px;object-fit:cover}
+.sp-fb b{font-size:clamp(14px,1.6vw,20px)}
+.sp-fb figcaption{padding:12px clamp(14px,3vw,34px)}
+.sp-ed2{gap:12px;margin-bottom:12px}
+.sp-ed-mid{padding:22px 0 14px}
+.sp-big{aspect-ratio:4/3}
+.sp-holohero{min-height:clamp(280px,34vh,420px)}
+.sp-holohero-in{padding-top:60px;padding-bottom:34px}
+.sp-holo-in{min-height:clamp(220px,26vw,340px)}
+.sp-vbigs{gap:14px}
+.sp-vbig video{aspect-ratio:16/9}
+.sp-vbig b{font-size:15px}
+.sp-vbig span{font-size:12px}
+.sp-vplay{width:52px;height:52px;font-size:17px}
+.sp-work h3{font-size:15px}
+.sp-work p{font-size:12.5px}
+.sp-grid{gap:14px}
+.sp-pricebig b{font-size:clamp(26px,3vw,34px)}
+.sp-pricebig>div{padding:18px}
+.sp-price-card>b{font-size:34px}
+.sp-line{padding:13px 0}
+.sp-line-n{font-size:clamp(15px,1.5vw,18px)}
+.sp-steps li{padding:14px}
+.sp-steps b{font-size:15px}
+.sp-uses article{padding:16px}
+.sp-uses h3{font-size:16px}
+.sp-uses p{font-size:13px}
+.sp-stats b{font-size:22px}
+.sp-foot{padding:34px 0 18px}
+.sp-foot-p{font-size:12.5px}
+.sp-crumbs{font-size:12px;margin-bottom:10px}
+@media(max-width:600px){
+  body{font-size:16px}
+  .sp-h1{font-size:clamp(24px,7.4vw,32px)}
+  .v2-h2,.sp-h2{font-size:clamp(19px,5.6vw,26px)}
+  .v2-sec,.sp-sec{padding:44px 0}
+  .sp-hero,.sp-hero-home{padding:22px 0 12px}
+  .sp-fb img{max-height:260px}
+  .sp-holohero{min-height:300px}
+  .sp-holo-in{min-height:230px}
+  .sp-ed-mid{padding:16px 0 10px}
+  .sp-vbig video{aspect-ratio:16/9}
+}
+.sp-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sp-g3 .sp-fb{margin:0}
+.sp-g3 .sp-fb img{max-height:300px}
+@media(max-width:760px){.sp-g3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sp-g3{grid-template-columns:1fr}.sp-g3 .sp-fb img{max-height:260px}}
+
+.sp-works-ed{padding:10px 0 20px}
+.sp-ed-mid{padding:10px 0 12px}
+.sp-g3 .sp-fb figcaption{padding:8px 12px;background:linear-gradient(transparent,rgba(3,9,15,.92) 60%)}
+.sp-g3 .sp-fb b{font-size:13px}
+.sp-g3 .sp-fb em{font-size:10.5px}
+.sp-g3 .sp-fb{overflow:hidden;border-radius:14px}
+.sp-g3 .sp-fb a{display:block}
+.sp-hero-home{padding-bottom:6px}
+
+.sp-g3 .sp-fb figcaption{padding-bottom:14px}
+.sp-ed-mid{gap:12px}
+@media(max-width:600px){
+  .sp-ed-mid{flex-direction:column;align-items:stretch;text-align:right}
+  .sp-ed-mid>div{order:1}
+  .sp-ed-mid>.v2-btn{order:2;justify-content:center;margin-top:6px}
+}
+
+
+.sp-holohero{overflow:hidden}
+.sp-holohero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.sp-holohero::after{background:linear-gradient(to top,rgba(3,9,15,.96) 6%,rgba(3,9,15,.55) 55%,rgba(3,9,15,.35))}
+@media(max-width:600px){.sp-holohero{min-height:340px}.sp-holohero-in{padding-top:34px}}
+
+
+.sp-dd{position:relative}
+.sp-dd>a{display:inline-flex;align-items:center;gap:6px}
+.sp-dd-menu{position:absolute;top:calc(100% + 10px);right:0;min-width:280px;background:#0E2334;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px;display:none;box-shadow:0 18px 44px rgba(0,0,0,.5);z-index:80}
+.sp-dd:hover .sp-dd-menu,.sp-dd:focus-within .sp-dd-menu{display:block}
+.sp-dd-menu a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:#D6E6EE;white-space:nowrap}
+.sp-dd-menu a:hover,.sp-dd-menu a.cur{background:rgba(45,212,191,.12);color:#B8F3EA}
+@media(max-width:900px){
+  .sp-dd-menu{position:static;display:block;background:transparent;border:0;box-shadow:none;padding:0;min-width:0;margin:4px 0 8px}
+  .sp-dd-menu a{padding:8px 10px;font-size:15px;color:#A9C2D0}
+}
+
+
+.sp-work-img.has-vid{cursor:pointer}
+.sp-work-img.has-vid video{pointer-events:none}
+.sp-work-img.has-vid::after{content:"";position:absolute;inset:0;background:rgba(6,16,26,.26);opacity:1;transition:opacity .18s ease;pointer-events:none}
+.sp-work-img.has-vid.playing::after{opacity:0}
+.sp-work-img.has-vid .sp-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(45,212,191,.92);color:#06231F;display:flex;align-items:center;justify-content:center;font-size:19px;z-index:3;transition:opacity .18s ease;pointer-events:none}
+.sp-work-img.has-vid.playing .sp-play{opacity:0}
+
+
+@media(max-width:560px){
+  .sp-work{height:auto!important;display:flex;flex-direction:column}
+  .sp-work h3{font-size:13.5px;line-height:1.55;margin:9px 10px 3px;overflow:visible;white-space:normal}
+  .sp-work p{font-size:12px;line-height:1.65;margin:0 10px 11px;overflow:visible;white-space:normal;display:block}
+  .sp-grid{align-items:start}
+}
+
+
+.sp-sec:has(.hm-video){padding:26px 0}
+.hm-video{margin:0 auto;position:relative;border:1px solid var(--line-2);border-radius:18px;overflow:hidden;background:var(--card);max-width:960px}
+.hm-video video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.hm-video.portrait{max-width:330px}
+.hm-video.portrait video{aspect-ratio:9/16;object-fit:contain}
+.hm-video-cap{padding:14px 18px 16px;display:grid;gap:5px;justify-items:center;text-align:center}
+.hm-video-cap p{font-size:13px;color:var(--muted);margin:0}
+@media(max-width:760px){.hm-video.portrait{max-width:260px}.sp-sec:has(.hm-video){padding:18px 0}}
+
+
+.sp-packs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 10px}
+.sp-pack{border:1px solid var(--line-2);border-radius:18px;padding:18px;background:var(--card);display:grid;gap:6px;justify-items:start;align-content:start}
+.sp-pack.hi{border-color:var(--gold);box-shadow:0 0 0 1px rgba(45,212,191,.22) inset}
+.sp-pack .nm{font-family:var(--font-head);font-size:16.5px;color:#fff}
+.sp-pack i{font-style:normal;font-size:12px;color:var(--muted)}
+.sp-pack b{font-family:var(--font-head);font-size:clamp(26px,3vw,32px);color:var(--gold);line-height:1.1}
+.sp-pack p{font-size:13px;color:var(--muted);margin:4px 0 2px}
+.sp-pack ul{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:13px;color:#C6D7E2}
+.sp-pack ul li::before{content:"✓ ";color:var(--gold)}
+.sp-deliv{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 8px}
+.sp-deliv>div{border:1px solid var(--line-2);border-radius:14px;padding:12px 16px;background:var(--card)}
+.sp-deliv span{display:block;font-size:12.5px;color:var(--muted)}
+.sp-deliv b{font-family:var(--font-head);font-size:17px;color:#fff}
+@media(max-width:760px){.sp-packs,.sp-deliv{grid-template-columns:1fr}.sp-pack b{font-size:26px}}
+.sp-pack b i{font-style:normal;font-size:13px;color:var(--muted);font-family:var(--font-body);font-weight:400}
+.sp-work-img.tall img{object-fit:contain;background:#07131E;padding:10px}
+.sp-work-link{display:block;color:inherit;text-decoration:none}
+
+
+.v2-lang{font-size:11.5px;letter-spacing:.08em;font-weight:700;padding:5px 11px;border:1px solid rgba(45,212,191,.45);border-radius:999px;color:#2DD4BF;line-height:1}
+.v2-lang:hover{background:rgba(45,212,191,.12);color:#2DD4BF}
+@media(max-width:600px){.sp-nav .v2-lang{margin-top:10px;align-self:flex-start;padding:8px 16px}}
+
+
+.sp-sample{display:inline-block;margin-inline-start:6px;padding:2px 9px;border-radius:999px;background:rgba(45,212,191,.15);color:#2DD4BF;font-size:11px;font-weight:700;letter-spacing:.03em;line-height:1.6;vertical-align:middle}
+
+</style>
+</head>
+<body>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<header class="v2-head">
+  <div class="v2-wrap v2-head-in">
+<a class="v2-brand" href="/en/">
+<svg viewBox="0 0 100 100"><polygon points="50,6 90,29 90,71 50,94 10,71 10,29" fill="rgba(var(--gold-rgb),.10)" stroke="var(--gold)" stroke-width="5"/><polygon points="50,28 72,41 72,63 50,76 28,63 28,41" fill="var(--purple)"/><polygon points="50,40 62,47 62,59 50,66 38,59 38,47" fill="var(--bg)"/></svg>
+<span><b>Emad Mahmoud</b><i>Ebda3 Studio</i></span></a>
+<nav class="v2-nav sp-nav" id="sp-nav"><a href="/en/" class="on">Work</a><a href="https://ebda3studio.github.io/en/services/">Services</a><a href="https://ebda3studio.github.io/en/hologram/">Hologram</a><a href="https://ebda3studio.github.io/en/about/">Studio</a><a href="https://ebda3studio.github.io/en/contact/">Contact</a><a href="/portfolio/" class="v2-lang" hreflang="ar">Arabic</a></nav>
+<a class="v2-head-cta" target="_blank" rel="noopener" href="https://wa.me/201150857626?text=Hello%20Emad%2C%20I%20found%20Ebda3%20Studio%20and%20would%20like%20to%20talk%20about%20a%20project.">WhatsApp</a>
+<button class="sp-burger" id="sp-burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="sp-hero"><div class="v2-wrap"><nav class="sp-crumbs"><a href="/en/">Home</a> / <span>Work</span></nav>
+<span class="v2-eyebrow">Work</span>
+<h1 class="sp-h1">113 projects and design samples.</h1>
+<p class="v2-lead sp-hero-lead">Delivered client work and studio design samples, all made in-house. Filter by category or search.</p>
+</div></section>
+<section class="sp-sec"><div class="v2-wrap">
+  <div class="sp-filters">
+    <div class="sp-chips"><button class="sp-chip on" data-c="All">All <i>113</i></button><button class="sp-chip" data-c="Archviz">Archviz <i>14</i></button><button class="sp-chip" data-c="Identity &amp; design">Identity &amp; design <i>19</i></button><button class="sp-chip" data-c="Hologram">Hologram <i>12</i></button><button class="sp-chip" data-c="Archviz &amp; hologram">Archviz &amp; hologram <i>13</i></button><button class="sp-chip" data-c="Video &amp; archviz">Video &amp; archviz <i>16</i></button><button class="sp-chip" data-c="Menu &amp; QR">Menu &amp; QR <i>10</i></button><button class="sp-chip" data-c="Ads &amp; social">Ads &amp; social <i>7</i></button><button class="sp-chip" data-c="Websites">Websites <i>6</i></button><button class="sp-chip" data-c="Channel management">Channel management <i>5</i></button><button class="sp-chip" data-c="Reels">Reels <i>4</i></button><button class="sp-chip" data-c="Quantity survey">Quantity survey <i>4</i></button><button class="sp-chip" data-c="Architectural design">Architectural design <i>3</i></button></div>
+    <input class="sp-search" id="sp-search" type="search" placeholder="Search: menu, logo, kitchen, hologram…" aria-label="Search the work">
+  </div>
+  <p class="sp-count" id="sp-count"></p>
+  <div class="sp-grid" id="sp-grid"><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Kitchen showroom — hologram display"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-showroom.html"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/showroom/kitchen-showroom-75s.mp4" poster="https://ebda3studio.pages.dev/assets/media/showroom/hero.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Kitchen showroom — hologram display</h3><p>A full kitchen floating as a lit 3D frame inside a showroom: 75-second film plus stills of the materials and lighting.</p></a><span class="sp-work-cat">Archviz &amp; hologram</span></article><article class="sp-work" data-c="Archviz" data-t="Apartment interior — two-bedroom"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apartment-60/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/apartment60/living-day.jpg" alt="Apartment interior — two-bedroom" loading="lazy" decoding="async"></div><h3>Apartment interior — two-bedroom</h3><p>9 images: day and night renders of every room.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="3D walkthrough — two-bedroom apartment"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apt60-tour-day-v2/"><div class="sp-work-img"><video src="https://ebda3studio.github.io/portfolio/videos/apt60-tour-day-v2.mp4" poster="https://ebda3studio.pages.dev/assets/media/apartment60/tour-day-poster.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>3D walkthrough — two-bedroom apartment</h3><p>One minute inside the flat, twice: daylight and night, with a caption for every room.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Event promo — sample"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/event-promo-amman/"><div class="sp-work-img"><video src="https://ebda3studio.github.io/portfolio/videos/event-promo-amman.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/event-promo-poster.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Event promo — sample</h3><p>24-second vertical reel: fast cuts on the beat, landmarks, animated Arabic type.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="QR menu — Marsa restaurant"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/01-menu/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/01-menu.jpg" alt="QR menu — Marsa restaurant" loading="lazy" decoding="async"></div><h3>QR menu — Marsa restaurant</h3><p>Digital menu with editable prices and a QR code.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Identity &amp; card — Ofoq Consulting"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/02-identity/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/02-identity.jpg" alt="Identity &amp; card — Ofoq Consulting" loading="lazy" decoding="async"></div><h3>Identity &amp; card — Ofoq Consulting</h3><p>Logo, identity and business card in Arabic type.</p><span class="sp-work-cat">Identity &amp; design<span class="sp-sample">Sample</span></span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Catalogue cover — Dar El-Nakhil"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/03-catalog-cover/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/03-catalog-cover.jpg" alt="Catalogue cover — Dar El-Nakhil" loading="lazy" decoding="async"></div><h3>Catalogue cover — Dar El-Nakhil</h3><p>Furniture catalogue cover with a warm identity.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Catalogue spread"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/04-catalog-spread/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/04-catalog-spread.jpg" alt="Catalogue spread" loading="lazy" decoding="async"></div><h3>Catalogue spread</h3><p>Image and price layout inside the catalogue.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Social post — Morning coffee"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/05-social/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/05-social.jpg" alt="Social post — Morning coffee" loading="lazy" decoding="async"></div><h3>Social post — Morning coffee</h3><p>Daily offer post at 1080 px.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Websites" data-t="Landing page — Nabd dental clinic"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/06-landing/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/06-landing.jpg" alt="Landing page — Nabd dental clinic" loading="lazy" decoding="async"></div><h3>Landing page — Nabd dental clinic</h3><p>Booking page with appointments and a WhatsApp button.</p><span class="sp-work-cat">Websites<span class="sp-sample">Sample</span></span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Deck cover — execution plan"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/07-deck-cover/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/07-deck-cover.jpg" alt="Deck cover — execution plan" loading="lazy" decoding="async"></div><h3>Deck cover — execution plan</h3><p>Presentation cover for a project.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Execution stages slide"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/08-deck-slide/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/portfolio/08-deck-slide.jpg" alt="Execution stages slide" loading="lazy" decoding="async"></div><h3>Execution stages slide</h3><p>Schedule slide inside the deck.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Hologram" data-t="Human hologram — dancing figure"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/dancer-land/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/dancer-land.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/dancer-land.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Human hologram — dancing figure</h3><p>A full figure on a turquoise light ring.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Hologram" data-t="Human hologram — vertical cut"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/dancer-vert/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/dancer-vert.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/dancer-vert.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Human hologram — vertical cut</h3><p>The same show in vertical format for reels.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Archviz" data-t="Kitchen render — 55 seconds"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-55/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-55.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-55.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Kitchen render — 55 seconds</h3><p>A full walkthrough in the kitchen at 1080p.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Official promo — 5 services"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/promo-v6/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/promo-v6.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/promo-v6.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Official promo — 5 services</h3><p>Quantity survey from plans, graphics and social, websites, editing, contact card.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Studio promo — hologram, Nawa and reels"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/promo/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/promo.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/promo.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Studio promo — hologram, Nawa and reels</h3><p>27-second promo: hologram, Nawa logo, reels, menu and web.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Hologram" data-t="Turquoise hologram robot"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-robot/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/holo-robot.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/holo-robot.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Turquoise hologram robot</h3><p>Robot figure on black — the showroom style.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Five coffee ad cards"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/coffee-cards/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/coffee-cards.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/coffee-cards.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Five coffee ad cards</h3><p>The coffee-bean series — five cards in one mood.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Reels" data-t="Motion reel — Nawa logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/motion-reel/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/motion-reel.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/motion-reel.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Motion reel — Nawa logo</h3><p>Logo in motion, plus shorts and a hologram.</p><span class="sp-work-cat">Reels</span></a></article><article class="sp-work" data-c="Websites" data-t="Arabic POS interface"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/pos-ui/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/pos-ui.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/pos-ui.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Arabic POS interface</h3><p>Cashier interface in Arabic, designed and built.</p><span class="sp-work-cat">Websites</span></a></article><article class="sp-work" data-c="Archviz" data-t="360 turn — light wood kitchen"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-360/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-360.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-360.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>360 turn — light wood kitchen</h3><p>A full turn around the kitchen from every angle.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Quantity survey" data-t="Five-service promo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/promo-services/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/promo-services.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/promo-services.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Five-service promo</h3><p>Quantity survey from plans, QR, websites, contact card.</p><span class="sp-work-cat">Quantity survey</span></a></article><article class="sp-work" data-c="Hologram" data-t="Hologram in front of a kitchen showroom"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-showroom/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/holo-showroom.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/holo-showroom.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Hologram in front of a kitchen showroom</h3><p>Wireframe kitchen projected in front of the shop.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Archviz" data-t="The kitchen builds — from empty to furnished"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-builds/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-builds.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-builds.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>The kitchen builds — from empty to furnished</h3><p>An empty room, then the kitchen builds step by step.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Kitchen — still 1"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-still-1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/kitchen-still-1.jpg" alt="Kitchen — still 1" loading="lazy" decoding="async"></div><h3>Kitchen — still 1</h3><p>Materials and lighting in one frame.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Kitchen — still 2"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-still-2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/kitchen-still-2.jpg" alt="Kitchen — still 2" loading="lazy" decoding="async"></div><h3>Kitchen — still 2</h3><p>Another angle with the same lighting.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Kitchen — still 3"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-still-3/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/kitchen-still-3.jpg" alt="Kitchen — still 3" loading="lazy" decoding="async"></div><h3>Kitchen — still 3</h3><p>Marble and wood detail.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Kitchen — still 4"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-still-4/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/kitchen-still-4.jpg" alt="Kitchen — still 4" loading="lazy" decoding="async"></div><h3>Kitchen — still 4</h3><p>Wide shot of the whole kitchen.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Hologram" data-t="Human hologram — 3D figure"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/hologram-human/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/hologram-human.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/hologram-human.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Human hologram — 3D figure</h3><p>A figure standing on a turquoise light ring.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Kitchen conversion — before and after"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-before-after/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-before-after.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-before-after.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Kitchen conversion — before and after</h3><p>An old kitchen turned into modern light wood.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Hologram" data-t="Night kitchen — plan projected on marble"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-scene-kitchen/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-scene-kitchen.jpg" alt="Night kitchen — plan projected on marble" loading="lazy" decoding="async"></div><h3>Night kitchen — plan projected on marble</h3><p>The plan on the island, lit turquoise from below.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Hologram" data-t="Living room — plan with dimensions and a 3D sofa"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-scene-living/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-scene-living.jpg" alt="Living room — plan with dimensions and a 3D sofa" loading="lazy" decoding="async"></div><h3>Living room — plan with dimensions and a 3D sofa</h3><p>The plan on the floor with the unit standing above it.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Hologram" data-t="Office reception — 3D building"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-scene-office/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-scene-office.jpg" alt="Office reception — 3D building" loading="lazy" decoding="async"></div><h3>Office reception — 3D building</h3><p>The building projected above the reception table.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Hologram" data-t="Before and after — the plan inside the space"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-scene-beforeafter/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-scene-beforeafter.jpg" alt="Before and after — the plan inside the space" loading="lazy" decoding="async"></div><h3>Before and after — the plan inside the space</h3><p>The same room empty, then the plan standing inside it.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Architectural design" data-t="Residential apartment — 96 m²"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/arch-apt/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/arch-apt.png" alt="Residential apartment — 96 m²" loading="lazy" decoding="async"></div><h3>Residential apartment — 96 m²</h3><p>Space and furniture layout at 1:50.</p><span class="sp-work-cat">Architectural design</span></a></article><article class="sp-work" data-c="Architectural design" data-t="Villa — ground floor"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/arch-villa/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/arch-villa.png" alt="Villa — ground floor" loading="lazy" decoding="async"></div><h3>Villa — ground floor</h3><p>Living room, guest area, kitchen, terrace and garden.</p><span class="sp-work-cat">Architectural design</span></a></article><article class="sp-work" data-c="Architectural design" data-t="Café — 126 m²"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/arch-cafe/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/arch-cafe.png" alt="Café — 126 m²" loading="lazy" decoding="async"></div><h3>Café — 126 m²</h3><p>Seating, bar, prep kitchen and entrance.</p><span class="sp-work-cat">Architectural design</span></a></article><article class="sp-work" data-c="Quantity survey" data-t="Quantity sheet — 96 m² apartment"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/boq-apt/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/boq-apt.png" alt="Quantity sheet — 96 m² apartment" loading="lazy" decoding="async"></div><h3>Quantity sheet — 96 m² apartment</h3><p>10 items from excavation to plumbing, with units and quantities.</p><span class="sp-work-cat">Quantity survey</span></a></article><article class="sp-work" data-c="Quantity survey" data-t="Quantity sheet — office building"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/boq-admin/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/boq-admin.png" alt="Quantity sheet — office building" loading="lazy" decoding="async"></div><h3>Quantity sheet — office building</h3><p>Two floors, 220 m²: concrete, steel, formwork and masonry.</p><span class="sp-work-cat">Quantity survey</span></a></article><article class="sp-work" data-c="Quantity survey" data-t="Fit-out estimate — 140 m² apartment"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/boq-finish/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/boq-finish.png" alt="Fit-out estimate — 140 m² apartment" loading="lazy" decoding="async"></div><h3>Fit-out estimate — 140 m² apartment</h3><p>Fit-out items with unit and total rates.</p><span class="sp-work-cat">Quantity survey</span></a></article><article class="sp-work" data-c="Channel management" data-t="HDD — channel banner"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/banner/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hdd/banner.jpg" alt="HDD — channel banner" loading="lazy" decoding="async"></div><h3>HDD — channel banner</h3><p>YouTube banner for horizontal directional drilling, 2048×339.</p><span class="sp-work-cat">Channel management</span></a></article><article class="sp-work" data-c="Channel management" data-t="HDD — channel logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/avatar/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hdd/avatar.jpg" alt="HDD — channel logo" loading="lazy" decoding="async"></div><h3>HDD — channel logo</h3><p>The round logo YouTube asks for.</p><span class="sp-work-cat">Channel management</span></a></article><article class="sp-work" data-c="Channel management" data-t="HDD — thumbnail 1"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/thumb1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hdd/thumb1.jpg" alt="HDD — thumbnail 1" loading="lazy" decoding="async"></div><h3>HDD — thumbnail 1</h3><p>Thumbnail with a clear headline and a close shot.</p><span class="sp-work-cat">Channel management</span></a></article><article class="sp-work" data-c="Channel management" data-t="HDD — thumbnail 2"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/thumb2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hdd/thumb2.jpg" alt="HDD — thumbnail 2" loading="lazy" decoding="async"></div><h3>HDD — thumbnail 2</h3><p>Same system, different colour for the topic.</p><span class="sp-work-cat">Channel management</span></a></article><article class="sp-work" data-c="Channel management" data-t="HDD — thumbnail 3"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/thumb3/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hdd/thumb3.jpg" alt="HDD — thumbnail 3" loading="lazy" decoding="async"></div><h3>HDD — thumbnail 3</h3><p>Thumbnail for a tool explainer.</p><span class="sp-work-cat">Channel management</span></a></article><article class="sp-work" data-c="Hologram" data-t="Hologram — kitchen"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-kitchen/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-kitchen.jpg" alt="Hologram — kitchen" loading="lazy" decoding="async"></div><h3>Hologram — kitchen</h3><p>The kitchen turns in front of the visitor in turquoise light.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Hologram" data-t="Hologram — living room"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-hall/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-hall.jpg" alt="Hologram — living room" loading="lazy" decoding="async"></div><h3>Hologram — living room</h3><p>The whole living room in one loop.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Hologram" data-t="Hologram — showroom"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/holo-gallery/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/holo-gallery.jpg" alt="Hologram — showroom" loading="lazy" decoding="async"></div><h3>Hologram — showroom</h3><p>The show running inside an exhibition space.</p><span class="sp-work-cat">Hologram</span></a></article><article class="sp-work" data-c="Archviz" data-t="Residential render — day"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/render-residential-day/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/render-residential-day.jpg" alt="Residential render — day" loading="lazy" decoding="async"></div><h3>Residential render — day</h3><p>Living room in natural daylight.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Residential render — night"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/render-residential-night/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/render-residential-night.jpg" alt="Residential render — night" loading="lazy" decoding="async"></div><h3>Residential render — night</h3><p>The same corner with warm night lighting.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Commercial render — day"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/render-commercial-day/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/render-commercial-day.jpg" alt="Commercial render — day" loading="lazy" decoding="async"></div><h3>Commercial render — day</h3><p>A showroom in daylight.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Commercial render — night"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/render-commercial-night/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/render-commercial-night.jpg" alt="Commercial render — night" loading="lazy" decoding="async"></div><h3>Commercial render — night</h3><p>The same space at night.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Office render — day"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/render-office-day/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/render-office-day.jpg" alt="Office render — day" loading="lazy" decoding="async"></div><h3>Office render — day</h3><p>An office interior in daylight.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Archviz" data-t="Office render — night"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/render-office-night/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/render-office-night.jpg" alt="Office render — night" loading="lazy" decoding="async"></div><h3>Office render — night</h3><p>The same office at night.</p><span class="sp-work-cat">Archviz</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Sama clinic identity"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/clinic-brand/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/clinic-brand.png" alt="Sama clinic identity" loading="lazy" decoding="async"></div><h3>Sama clinic identity</h3><p>Logo, colours and type on one sheet.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Sama clinic identity — applied"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/clinic-applied/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/clinic-applied.jpg" alt="Sama clinic identity — applied" loading="lazy" decoding="async"></div><h3>Sama clinic identity — applied</h3><p>Card, services list and post in the same identity.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Rukn café identity"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/cafe-brand/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/cafe-brand.png" alt="Rukn café identity" loading="lazy" decoding="async"></div><h3>Rukn café identity</h3><p>A warm logo, coffee colours and clear type.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Rukn café identity — applied"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/cafe-applied/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/cafe-applied.jpg" alt="Rukn café identity — applied" loading="lazy" decoding="async"></div><h3>Rukn café identity — applied</h3><p>Card, menu and post in one mood.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Mada engineering identity"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/eng-brand/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/eng-brand.png" alt="Mada engineering identity" loading="lazy" decoding="async"></div><h3>Mada engineering identity</h3><p>Identity for an engineering office in quiet blue.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Mada engineering identity — applied"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/eng-applied/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/new/eng-applied.jpg" alt="Mada engineering identity — applied" loading="lazy" decoding="async"></div><h3>Mada engineering identity — applied</h3><p>Card, scope of work and post.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Restaurant menu"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/mn1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/mn1.jpg" alt="Restaurant menu" loading="lazy" decoding="async"></div><h3>Restaurant menu</h3><p>Clear layers and readable prices, ready for print and QR.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Café menu"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/mn2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/mn2.jpg" alt="Café menu" loading="lazy" decoding="async"></div><h3>Café menu</h3><p>Calm colours and a layout that helps the customer choose fast.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Crepe menu"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/mn3/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/mn3.jpg" alt="Crepe menu" loading="lazy" decoding="async"></div><h3>Crepe menu</h3><p>A young look built for quick orders and delivery.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Printed menu — lighting version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/menu-print-restaurant/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/menu-print-restaurant.jpg" alt="Printed menu — lighting version" loading="lazy" decoding="async"></div><h3>Printed menu — lighting version</h3><p>The print version with the same layout, A3 folded.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Crepe menu — print version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/menu-print-crepe/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/menu-print-crepe.jpg" alt="Crepe menu — print version" loading="lazy" decoding="async"></div><h3>Crepe menu — print version</h3><p>Final export for print in CMYK.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Restaurant QR card"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/qr1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/qr1.jpg" alt="Restaurant QR card" loading="lazy" decoding="async"></div><h3>Restaurant QR card</h3><p>A table card that opens the menu on the phone.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="Café QR card"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/qr2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/qr2.jpg" alt="Café QR card" loading="lazy" decoding="async"></div><h3>Café QR card</h3><p>The same idea in the café&#x27;s identity and colours.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="QR card — large print"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/qr-table-restaurant/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/qr-table-restaurant.jpg" alt="QR card — large print" loading="lazy" decoding="async"></div><h3>QR card — large print</h3><p>A counter stand with the same code.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Menu &amp; QR" data-t="QR card — café version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/qr-table-cafe/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/qr-table-cafe.jpg" alt="QR card — café version" loading="lazy" decoding="async"></div><h3>QR card — café version</h3><p>The café version with softer type and less detail.</p><span class="sp-work-cat">Menu &amp; QR</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Restaurant logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/lg1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/lg1.jpg" alt="Restaurant logo" loading="lazy" decoding="async"></div><h3>Restaurant logo</h3><p>A simple mark that works on signage and print.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Coffee logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/lg2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/lg2.jpg" alt="Coffee logo" loading="lazy" decoding="async"></div><h3>Coffee logo</h3><p>A warm mark for small cafés.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Clinic logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/lg3/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/lg3.jpg" alt="Clinic logo" loading="lazy" decoding="async"></div><h3>Clinic logo</h3><p>A clean shape that builds trust at first sight.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Gym logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/lg4/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/lg4.jpg" alt="Gym logo" loading="lazy" decoding="async"></div><h3>Gym logo</h3><p>A strong mark that reads on a t-shirt and a sign.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Nawa — the logo in motion"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/nawa-02/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/nawa-02.png" alt="Nawa — the logo in motion" loading="lazy" decoding="async"></div><h3>Nawa — the logo in motion</h3><p>Animating the mark itself instead of a still image.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Restaurant logo — final file"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/logo-restaurant-hi/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/logo-restaurant-hi.jpg" alt="Restaurant logo — final file" loading="lazy" decoding="async"></div><h3>Restaurant logo — final file</h3><p>The vector version, adjusted for print.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Clinic logo — print version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/logo-clinic-hi/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/logo-clinic-hi.jpg" alt="Clinic logo — print version" loading="lazy" decoding="async"></div><h3>Clinic logo — print version</h3><p>Preparing the logo for outdoor signage.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Identity &amp; design" data-t="Gym logo — print version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/logo-gym-hi/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/logo-gym-hi.jpg" alt="Gym logo — print version" loading="lazy" decoding="async"></div><h3>Gym logo — print version</h3><p>The one-colour version for t-shirts.</p><span class="sp-work-cat">Identity &amp; design</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Grill post"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/sp1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/sp1.jpg" alt="Grill post" loading="lazy" decoding="async"></div><h3>Grill post</h3><p>An ad post with the dish and one clear line.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Café post"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/sp6/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/sp6.jpg" alt="Café post" loading="lazy" decoding="async"></div><h3>Café post</h3><p>Today&#x27;s offer in a design that stops the scroll.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Offer post — one price"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/post-grill/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/post-grill.jpg" alt="Offer post — one price" loading="lazy" decoding="async"></div><h3>Offer post — one price</h3><p>An offer ad with one large price in the middle.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Weekly offer post"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/post-offer/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/post-offer.jpg" alt="Weekly offer post" loading="lazy" decoding="async"></div><h3>Weekly offer post</h3><p>A design that repeats every week from the same template.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Ads &amp; social" data-t="Café post — print version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/post-cafe/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/post-cafe.jpg" alt="Café post — print version" loading="lazy" decoding="async"></div><h3>Café post — print version</h3><p>A version for printing on a small stand.</p><span class="sp-work-cat">Ads &amp; social</span></a></article><article class="sp-work" data-c="Websites" data-t="WhatsApp menu page"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/pg_menu/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/pg_menu.jpg" alt="WhatsApp menu page" loading="lazy" decoding="async"></div><h3>WhatsApp menu page</h3><p>A one-page menu that opens from a QR code or a link.</p><span class="sp-work-cat">Websites</span></a></article><article class="sp-work" data-c="Websites" data-t="Engineering office page"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/pg_nile/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/pg_nile.jpg" alt="Engineering office page" loading="lazy" decoding="async"></div><h3>Engineering office page</h3><p>A page presenting the office&#x27;s services and work.</p><span class="sp-work-cat">Websites</span></a></article><article class="sp-work" data-c="Websites" data-t="Café page — English"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/pg_cafe/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/g/pg_cafe.jpg" alt="Café page — English" loading="lazy" decoding="async"></div><h3>Café page — English</h3><p>An English version for a project serving a foreign audience.</p><span class="sp-work-cat">Websites</span></a></article><article class="sp-work" data-c="Websites" data-t="Engineering office page — full layout"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/engineering-office/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/engineering-office.jpg" alt="Engineering office page — full layout" loading="lazy" decoding="async"></div><h3>Engineering office page — full layout</h3><p>A full page with projects and videos.</p><span class="sp-work-cat">Websites</span></a></article><article class="sp-work" data-c="Reels" data-t="Restaurant reel — menu on WhatsApp"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/p1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/reels-video/p1.jpg" alt="Restaurant reel — menu on WhatsApp" loading="lazy" decoding="async"></div><h3>Restaurant reel — menu on WhatsApp</h3><p>A 20-second reel explaining the menu idea.</p><span class="sp-work-cat">Reels</span></a></article><article class="sp-work" data-c="Reels" data-t="Café reel — ordering fast"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/p2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/reels-video/p2.jpg" alt="Café reel — ordering fast" loading="lazy" decoding="async"></div><h3>Café reel — ordering fast</h3><p>Fast editing on the music beat.</p><span class="sp-work-cat">Reels</span></a></article><article class="sp-work" data-c="Reels" data-t="Kinetic type — the words are the motion"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/np2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/reels-video/np2.jpg" alt="Kinetic type — the words are the motion" loading="lazy" decoding="async"></div><h3>Kinetic type — the words are the motion</h3><p>Arabic type animation that carries the message.</p><span class="sp-work-cat">Reels</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Island kitchen — night render"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/k1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/interior/k1.jpg" alt="Island kitchen — night render" loading="lazy" decoding="async"></div><h3>Island kitchen — night render</h3><p>Night lighting render of a kitchen with an island.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="L-shaped kitchen"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/k2/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/interior/k2.jpg" alt="L-shaped kitchen" loading="lazy" decoding="async"></div><h3>L-shaped kitchen</h3><p>Lighting and materials laid out realistically.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="150 m² apartment — empty"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/20-apt150-empty/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/spaces/20-apt150-empty.jpg" alt="150 m² apartment — empty" loading="lazy" decoding="async"></div><h3>150 m² apartment — empty</h3><p>Showing the space before furnishing.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="The same apartment — furnished"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/21-apt150-furnished/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/spaces/21-apt150-furnished.jpg" alt="The same apartment — furnished" loading="lazy" decoding="async"></div><h3>The same apartment — furnished</h3><p>The same place after furnishing.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="150 m² apartment — living room"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apt150-salon/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/apt150-salon.jpg" alt="150 m² apartment — living room" loading="lazy" decoding="async"></div><h3>150 m² apartment — living room</h3><p>The living corner in daylight.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="150 m² apartment — kitchen"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apt150-kitchen/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/apt150-kitchen.jpg" alt="150 m² apartment — kitchen" loading="lazy" decoding="async"></div><h3>150 m² apartment — kitchen</h3><p>Kitchen detail and materials.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Hologram logo"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/h3/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/holo-video/h3.jpg" alt="Hologram logo" loading="lazy" decoding="async"></div><h3>Hologram logo</h3><p>The logo shown on the hologram display.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Hologram menu"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/h4/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/holo-video/h4.jpg" alt="Hologram menu" loading="lazy" decoding="async"></div><h3>Hologram menu</h3><p>A menu displayed in the showroom or the branch.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Display screen — menu and offers"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/s1/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/screen-video/s1.jpg" alt="Display screen — menu and offers" loading="lazy" decoding="async"></div><h3>Display screen — menu and offers</h3><p>Screen video for the shop or the stand.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Hologram in a showroom — wide shot"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/hologram-reality-wide/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hologram-reality-wide.jpg" alt="Hologram in a showroom — wide shot" loading="lazy" decoding="async"></div><h3>Hologram in a showroom — wide shot</h3><p>The device running in a real product showroom.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Hologram — show detail"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/hologram-reality-close/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hologram-reality-close.jpg" alt="Hologram — show detail" loading="lazy" decoding="async"></div><h3>Hologram — show detail</h3><p>Close shot of the floating image.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Archviz &amp; hologram" data-t="Hologram — visitors"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/hologram-viewers/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/works/hologram-viewers.jpg" alt="Hologram — visitors" loading="lazy" decoding="async"></div><h3>Hologram — visitors</h3><p>People watching the show in the showroom.</p><span class="sp-work-cat">Archviz &amp; hologram</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="60 m² apartment walkthrough"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apartment_60m/"><div class="sp-work-img"><img src="https://ebda3studio.pages.dev/assets/media/video/apartment_60m.jpg" alt="60 m² apartment walkthrough" loading="lazy" decoding="async"></div><h3>60 m² apartment walkthrough</h3><p>A full presentation video of a 60 m² apartment.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Two-storey villa — exterior"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/villa_two_storey/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/villa_two_storey.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/villa_two_storey.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Two-storey villa — exterior</h3><p>An architectural presentation of the villa from outside.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="From plan to reality"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/drawing_to_reality/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/drawing_to_reality.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/drawing_to_reality.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>From plan to reality</h3><p>The plan turning into a full space.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Hologram in an office"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/office_hologram/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/office_hologram.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/office_hologram.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Hologram in an office</h3><p>The hologram presentation inside an engineering office.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Hologram — short loop"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/hologram_loop/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/hologram_loop.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/hologram_loop.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Hologram — short loop</h3><p>A 10-second loop repeating on the device.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="The hologram device running"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/machine_at_work/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/machine_at_work.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/machine_at_work.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>The hologram device running</h3><p>The device itself during a show.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Kitchen — day and night"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-day-night/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-day-night.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-day-night.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Kitchen — day and night</h3><p>The same kitchen under two lighting setups.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Wide kitchen tour"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-wide/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-wide.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-wide.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Wide kitchen tour</h3><p>A camera tour of a large kitchen.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="Kitchen tour — web version"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/kitchen-tour/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/video/kitchen-tour.mp4" poster="https://ebda3studio.pages.dev/assets/media/video/kitchen-tour.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>Kitchen tour — web version</h3><p>A lighter version of the tour for the web.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="150 m² apartment — empty walkthrough"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apt150-empty/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/eng/apt150-empty.mp4" poster="https://ebda3studio.pages.dev/assets/media/eng/apt150-empty.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>150 m² apartment — empty walkthrough</h3><p>A full walkthrough with the apartment empty.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article><article class="sp-work" data-c="Video &amp; archviz" data-t="150 m² apartment — furnished walkthrough"><a class="sp-work-link" href="https://ebda3studio.pages.dev/en/works/apt150-furnished/"><div class="sp-work-img"><video src="https://ebda3studio.pages.dev/assets/media/eng/apt150-furnished.mp4" poster="https://ebda3studio.pages.dev/assets/media/eng/apt150-furnished.jpg" preload="none" playsinline muted loop></video><span class="sp-badge">Video</span></div><h3>150 m² apartment — furnished walkthrough</h3><p>The same walkthrough after furnishing.</p><span class="sp-work-cat">Video &amp; archviz</span></a></article></div>
+  <p class="sp-empty" id="sp-empty" hidden>Nothing matches that. Try another word or category.</p>
+</div></section>
+<section class="sp-sec"><div class="v2-wrap" style="text-align:center">
+  <h2 class="sp-h2">Need something like this for a client?</h2>
+  <p class="v2-lead" style="max-width:56ch;margin:10px auto 18px">Send the plan or the brief and we return finished files in your brand — white-label, no client contact.</p>
+  <a class="v2-btn v2-btn-solid" target="_blank" rel="noopener" href="https://wa.me/201150857626?text=Hello%20Emad%2C%20I%20found%20Ebda3%20Studio%20and%20would%20like%20to%20talk%20about%20a%20project.">WhatsApp us</a>
+  <a class="v2-btn v2-btn-ghost" href="/en/#contact" style="margin-inline-start:8px">Email and phone</a>
+</div></section>
+</main>
+<footer class="sp-foot">
+  <div class="v2-wrap sp-foot-in">
+    <div>
+      <b class="sp-foot-brand">Emad Mahmoud — Ebda3 Studio</b>
+<p class="sp-foot-p">Interior renders, archviz, hologram scenes, identity and print. Based in Mansoura, Egypt; working with agencies worldwide.</p>
+    </div>
+    <div class="sp-foot-col">
+      <b>Pages</b>
+<a href="/en/">Home</a><a href="/en/">Work</a><a href="https://ebda3studio.github.io/en/services/">Services</a><a href="https://ebda3studio.github.io/en/hologram/">Hologram</a><a href="https://ebda3studio.github.io/en/about/">Studio</a><a href="https://ebda3studio.github.io/en/contact/">Contact</a><a href="/portfolio/">Arabic version</a>
+    </div>
+    <div class="sp-foot-col">
+      <b>Contact</b>
+<a href="https://wa.me/201150857626?text=Hello%20Emad%2C%20I%20found%20Ebda3%20Studio%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a><a href="tel:+201150857626" dir="ltr">+20 115 085 7626</a><a href="mailto:e9093384@gmail.com">e9093384@gmail.com</a>
+    </div>
+  </div>
+  <div class="v2-wrap sp-foot-bot">
+    <span>© 2026 Emad Mahmoud — Ebda3 Studio · Mansoura, Egypt</span>
+    <span dir="ltr">Ebda3 Studio</span>
+  </div>
+</footer>
+
+
+<script data-goatcounter="https://ebda3studio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var burger = document.getElementById('sp-burger');
+  var nav = document.getElementById('sp-nav');
+  if (burger && nav) {
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  
+  var grid = document.getElementById('sp-grid');
+  if (grid) {
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.sp-work'));
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.sp-chip'));
+    var search = document.getElementById('sp-search');
+    var count = document.getElementById('sp-count');
+    var empty = document.getElementById('sp-empty');
+    var firstChip = document.querySelector('.sp-chip');
+    var ALLCAT = firstChip ? firstChip.getAttribute('data-c') : 'All';
+    var curCat = ALLCAT;
+    var isEN = document.documentElement.lang === 'en';
+    function apply(){
+      var q = (search && search.value || '').trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(c){
+        var okCat = curCat === ALLCAT || c.getAttribute('data-c') === curCat;
+        var hay = (c.getAttribute('data-t') + ' ' + c.textContent).toLowerCase();
+        var okQ = !q || hay.indexOf(q) > -1;
+        var show = okCat && okQ;
+        c.style.display = show ? '' : 'none';
+        if (show) shown++;
+      });
+      if (count) { if(isEN){ count.textContent = shown + ' of ' + cards.length + ' works'; } else { var ARD='0123456789'; var f=function(n){return String(n).replace(/[0-9]/g,function(d){return ARD[+d];});}; count.textContent = 'Showing ' + f(shown) + ' of ' + f(cards.length) + ' works'; } }
+      if (empty) empty.hidden = shown > 0;
+    }
+    chips.forEach(function(ch){
+      ch.addEventListener('click', function(){
+        chips.forEach(function(o){ o.classList.remove('on'); });
+        ch.classList.add('on');
+        curCat = ch.getAttribute('data-c');
+        apply();
+      });
+    });
+    if (search) search.addEventListener('input', apply);
+    apply();
+  }
+  
+  var vids = Array.prototype.slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){
+    v.addEventListener('play', function(){
+      vids.forEach(function(o){ if (o !== v && !o.hasAttribute('autoplay')) o.pause(); });
+    });
+  });
+})();
+
+
+(function(){
+  document.documentElement.classList.add('js-rev');
+  var els=Array.prototype.slice.call(document.querySelectorAll('.sp-rev'));
+  if(!els.length) return;
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in');}); return; }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  },{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  els.forEach(function(e){ io.observe(e); });
+})();
+
+
+(function(){
+  document.documentElement.classList.add('js-rev');
+  var els=Array.prototype.slice.call(document.querySelectorAll('.sp-rev'));
+  if(!els.length) return;
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in');}); return; }
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } });
+  },{rootMargin:'0px 0px -8% 0px',threshold:0.05});
+  els.forEach(function(e){ io.observe(e); });
+})();
+
+
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.sp-vplay'); if(!b) return;
+    var fig=b.closest('.sp-vbig'), v=fig&&fig.querySelector('video'); if(!v) return;
+    fig.classList.add('playing');
+    v.muted=false; v.play();
+  });
+})();
+
+
+(function(){
+  document.querySelectorAll('.sp-work-img').forEach(function(box){
+    var v = box.querySelector('video');
+    if (!v) return;
+    box.classList.add('has-vid');
+    if (!box.querySelector('.sp-play')) {
+      var b = document.createElement('span');
+      b.className = 'sp-play';
+      b.textContent = '▶';
+      box.appendChild(b);
+    }
+    function play(){ var pr = v.play(); if (pr && pr.catch) pr.catch(function(){}); box.classList.add('playing'); }
+    function stop(){ v.pause(); try { v.currentTime = 0; } catch (e) {} box.classList.remove('playing'); }
+    box.addEventListener('mouseenter', play);
+    box.addEventListener('mouseleave', stop);
+    box.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); if (v.paused) { play(); } else { stop(); } }, true);
+  });
+})();
+
+
+(function(){
+  var w=document.querySelector('.hm-hero-vid'); if(!w) return;
+  var v=w.querySelector('video'), b=w.querySelector('.hm-snd'); if(!v||!b) return;
+  b.addEventListener('click',function(){
+    v.muted=!v.muted;
+    if(!v.muted){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); }
+    b.setAttribute('aria-pressed', v.muted?'false':'true');
+    b.textContent = v.muted?'\uD83D\uDD0A':'\uD83D\uDD07';
+  });
+})();
+
+</script>
+</body>
+</html>
