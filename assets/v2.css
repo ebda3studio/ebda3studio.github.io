@@ -1,0 +1,142 @@
+/* ============================================================
+   تخطيط v2 — إيديتوري، مش كروت
+   ============================================================ */
+.v2-wrap{width:min(1240px,92vw);margin-inline:auto}
+.v2-sec{padding:clamp(56px,7vw,110px) 0}
+.v2-eyebrow{font-family:var(--font-head);font-size:12.5px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.v2-h2{font-family:var(--font-head);font-size:clamp(30px,4.4vw,54px);line-height:1.05;margin:10px 0 0;letter-spacing:-1px}
+.v2-lead{color:var(--muted);font-size:18px;max-width:56ch;margin-top:14px}
+
+/* ---------- header ---------- */
+.v2-head{position:sticky;top:0;z-index:60;background:var(--header-bg);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.v2-head-in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.v2-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.v2-brand svg{width:40px;height:40px}
+.v2-brand b{font-family:var(--font-head);font-size:17px;display:block;line-height:1.1}
+.v2-brand i{font-style:normal;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+.v2-nav{display:flex;gap:26px;font-size:14.5px}
+.v2-nav a{color:var(--text-2);text-decoration:none}
+.v2-nav a:hover{color:var(--gold)}
+.v2-head-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:99px;background:var(--gold);color:#fff;text-decoration:none;font-family:var(--font-head);font-size:14px;font-weight:700}
+
+/* ---------- hero ---------- */
+.v2-hero{padding:clamp(36px,5vw,70px) 0 clamp(40px,6vw,90px)}
+.v2-hero-grid{display:grid;grid-template-columns:1fr minmax(280px,34%);gap:clamp(28px,4vw,64px);align-items:start}
+.v2-hero h1{font-family:var(--font-head);font-size:clamp(40px,6.4vw,88px);line-height:1.12;letter-spacing:-2px;margin:14px 0 0;padding-top:6px}
+.v2-hero h1 span{color:var(--gold)}
+.v2-hero .v2-lead{font-size:clamp(16px,1.5vw,19px);margin-top:22px}
+.v2-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.v2-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:99px;text-decoration:none;font-family:var(--font-head);font-size:15px;font-weight:700;border:1px solid transparent}
+.v2-btn-solid{background:var(--gold);color:#fff}
+.v2-btn-ghost{border-color:var(--line-2);color:var(--text)}
+.v2-btn-dark{background:var(--purple);color:#fff}
+.v2-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line-2)}
+.v2-meta div{font-size:13px;color:var(--muted)}
+.v2-meta b{display:block;font-family:var(--font-head);font-size:17px;color:var(--text);margin-bottom:2px}
+
+/* العمود الثابت: شغلنا بيتحرك مع السكرول */
+.v2-sticky{position:sticky;top:96px;height:min(66vh,540px);border-radius:24px;overflow:hidden;border:1px solid var(--line-2);background:var(--card-solid)}
+.v2-film{display:flex;flex-direction:column;gap:12px;padding:12px;will-change:transform}
+.v2-film img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.v2-sticky-tag{position:absolute;inset-inline-start:16px;bottom:16px;z-index:2;font-family:var(--font-head);font-size:12px;letter-spacing:.1em;background:var(--glass);border:1px solid var(--line-2);color:var(--text);padding:7px 13px;border-radius:99px;backdrop-filter:blur(6px)}
+
+/* ---------- خدمات: أكورديون بأرقام ---------- */
+.v2-svc{border-top:1px solid var(--line-2)}
+.v2-svc-item{border-bottom:1px solid var(--line-2)}
+.v2-svc-head{display:flex;align-items:center;gap:clamp(14px,2vw,28px);width:100%;padding:clamp(18px,2.4vw,28px) 0;background:none;border:0;cursor:pointer;color:inherit;text-align:right}
+.v2-svc-num{font-family:var(--font-head);font-size:13px;font-weight:800;color:var(--gold);min-width:38px;letter-spacing:.08em}
+.v2-svc-name{flex:1;font-family:var(--font-head);font-size:clamp(20px,2.6vw,32px);font-weight:800;letter-spacing:-.5px}
+.v2-svc-price{font-family:var(--font-head);font-size:15px;color:var(--muted);white-space:nowrap}
+.v2-svc-price b{color:var(--gold);font-size:19px}
+.v2-svc-sign{width:26px;height:26px;position:relative;flex:0 0 auto}
+.v2-svc-sign::before,.v2-svc-sign::after{content:"";position:absolute;inset-inline-start:50%;top:50%;background:var(--text);transform:translate(-50%,-50%);transition:transform .3s}
+.v2-svc-sign::before{width:15px;height:1.6px}
+.v2-svc-sign::after{width:1.6px;height:15px}
+.v2-svc-item.open .v2-svc-sign::after{transform:translate(-50%,-50%) rotate(90deg)}
+.v2-svc-body{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1)}
+.v2-svc-in{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(20px,3vw,44px);padding:0 0 clamp(22px,3vw,34px)}
+.v2-svc-in p{color:var(--muted);margin:0 0 14px}
+.v2-svc-in ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.v2-svc-in li{position:relative;padding-inline-start:20px;color:var(--text-2);font-size:15px}
+.v2-svc-in li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.85}
+.v2-svc-side{border-inline-start:1px solid var(--line-2);padding-inline-start:clamp(16px,2vw,28px)}
+.v2-svc-side h4{font-family:var(--font-head);font-size:13px;color:var(--muted);margin:0 0 10px;font-weight:600}
+.v2-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.v2-chips span{font-size:12.5px;padding:6px 12px;border-radius:99px;border:1px solid var(--line-2);color:var(--text-2)}
+
+/* ---------- أعمال: جاليري أفقي ---------- */
+.v2-strip-wrap{position:relative}
+.v2-strip{scroll-padding-inline:max(4vw,calc((100vw - 1240px)/2));display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px max(4vw,calc((100vw - 1240px)/2)) 18px;scrollbar-width:none;cursor:grab}
+.v2-strip.dragging{cursor:grabbing;scroll-behavior:auto}
+.v2-strip::-webkit-scrollbar{display:none}
+.v2-card{flex:0 0 min(78vw,470px);scroll-snap-align:start}
+.v2-card-img{position:relative;border-radius:22px;overflow:hidden;background:var(--cover-bg);border:1px solid var(--line)}
+.v2-card-img img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .6s}
+.v2-card:hover .v2-card-img img{transform:scale(1.03)}
+.v2-card-cat{position:absolute;top:12px;inset-inline-start:12px;font-family:var(--font-head);font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:99px;background:rgba(var(--white-rgb),.9);color:var(--bg)}
+.v2-card h3{font-family:var(--font-head);font-size:18px;margin:14px 0 4px}
+.v2-card p{color:var(--muted);font-size:14px;margin:0}
+.v2-arrows{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.v2-arrow{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:var(--card-solid);color:var(--text);cursor:pointer;font-size:18px;display:grid;place-items:center}
+.v2-arrow:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ---------- قبل / بعد full bleed ---------- */
+.v2-ba{position:relative;height:clamp(320px,58vw,620px);overflow:hidden;--pos:50%}
+.v2-ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v2-ba .after{clip-path:inset(0 0 0 var(--pos))}
+.v2-ba-handle{position:absolute;top:0;bottom:0;inset-inline-start:var(--pos);width:2px;background:var(--gold);cursor:ew-resize}
+.v2-ba-handle span{position:absolute;top:50%;inset-inline-start:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:16px;box-shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+.v2-ba-tag{position:absolute;bottom:18px;font-family:var(--font-head);font-size:12.5px;padding:7px 14px;border-radius:99px;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(6px)}
+.v2-ba-tag.b{inset-inline-start:18px}
+.v2-ba-tag.a{inset-inline-end:18px}
+
+/* ---------- طريقة الشغل: تايم لاين رفيع ---------- */
+.v2-tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line-2)}
+.v2-tl li{position:relative;padding:26px 22px 0 0;list-style:none}
+.v2-tl li::before{content:"";position:absolute;top:-5px;inset-inline-start:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.v2-tl b{display:block;font-family:var(--font-head);font-size:15px;margin-bottom:6px}
+.v2-tl span{color:var(--muted);font-size:14px}
+.v2-tl em{display:block;font-style:normal;font-family:var(--font-head);font-size:12px;color:var(--gold);letter-spacing:.12em;margin-bottom:8px}
+
+/* ---------- تواصل + فوتر ---------- */
+.v2-contact{background:var(--alt-bg);border-block:1px solid var(--line)}
+.v2-contact-in{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between}
+.v2-foot{padding:36px 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}
+.v2-foot a{color:var(--text-2);text-decoration:none}
+
+@media (max-width:900px){
+  .v2-hero-grid{grid-template-columns:1fr}
+  .v2-sticky{position:relative;top:0;height:300px;margin-top:26px}
+  .v2-nav{display:none}
+  .v2-svc-in{grid-template-columns:1fr}
+  .v2-svc-side{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line-2);padding-top:16px}
+  .v2-tl{grid-template-columns:1fr 1fr;row-gap:26px}
+  .v2-svc-price{font-size:13px}
+}
+
+/* ---------- faq ---------- */
+.v2-faq{margin-top:30px;border-top:1px solid var(--line)}
+.v2-faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.v2-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-family:var(--font-head);font-weight:700;font-size:clamp(16px,1.5vw,20px);color:var(--text)}
+.v2-faq summary::-webkit-details-marker{display:none}
+.v2-faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--gold);font-weight:400;flex:none}
+.v2-faq details[open] summary::after{content:"\2013"}
+.v2-faq p{margin:12px 0 0;color:var(--muted);max-width:74ch;line-height:1.9;font-size:15.5px}
+
+@media (max-width:600px){
+  .v2-svc-head{gap:10px}
+  .v2-svc-name{font-size:19px;line-height:1.3;min-width:0}
+  .v2-svc-price{flex:0 0 auto;font-size:12.5px;white-space:normal;max-width:36%;line-height:1.45;text-align:start}
+  .v2-svc-price b{font-size:15px}
+  .v2-svc-num{min-width:24px;font-size:12px}
+  .v2-svc-sign{width:20px;height:20px}
+  .v2-svc-sign::before{width:12px}
+  .v2-svc-sign::after{height:12px}
+}
+
+@media (max-width:600px){
+  .v2-tl{grid-template-columns:1fr;border-top:0;margin-top:26px;border-inline-start:1px solid var(--line-2);margin-inline-start:6px}
+  .v2-tl li{padding:0 0 24px;padding-inline-start:20px}
+  .v2-tl li:last-child{padding-bottom:0}
+  .v2-tl li::before{top:6px;inset-inline-start:-5px}
+}
